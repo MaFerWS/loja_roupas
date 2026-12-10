@@ -6,14 +6,18 @@
 
 | # | Pergunta | Resposta | Data |
 |---|---|---|---|
-| 1 | O dono estará em Canindé durante os 90 dias? Se não, quem é o responsável local e com que poder de decisão? | PENDENTE | |
-| 2 | Já existe CNPJ? Qual contador? | PENDENTE | |
-| 3 | Quanto do orçamento (teto R$ 150 mil) está disponível agora e quanto vem depois? | PENDENTE | |
-| 4 | O imóvel tem pendências (documentação, IPTU, habite-se, padrão de energia)? | PENDENTE | |
-| 5 | Tolerância a risco: abrir em 28/11 com a loja "boa o suficiente" ou em 05/12 mais completa? | PENDENTE | |
-| 6 | Horário de funcionamento (seg–sex 8h–18h, sáb 8h–14h) está certo? | PENDENTE | |
-| 7 | Pé-direito, janelas, pontos elétricos/hidráulicos, piso, forro e padrão de energia | PENDENTE | |
+| 1 | O dono estará em Canindé durante os 90 dias? | **Sim, o tempo todo.** Toca a loja pessoalmente. | 10/12/2026 |
+| 2 | Já existe CNPJ? Qual contador? | **Tem contador. Ainda não tem CNPJ da loja.** | 10/12/2026 |
+| 3 | Quanto do orçamento está disponível agora? | **De R$ 120 mil a R$ 150 mil disponíveis.** | 10/12/2026 |
+| 4 | Quando começar e inaugurar? | **O plano começa em janeiro de 2027. A inauguração é no fim de fevereiro: meta no sábado, 27/02/2027.** O plano de novembro de 2026 deixou de valer. | 10/12/2026 |
+| 5 | Estoque inicial | **~R$ 25 mil em peças (~640 peças pelo mix novo).** O dono prefere a loja mais enxuta, com reposição frequente. | 10/12/2026 |
+| 6 | Equipe na abertura | **O dono, uma gerente CLT e uma vendedora CLT.** | 10/12/2026 |
+| 7 | Categorias | **Tirar a moda íntima. Reforçar o plus size (~15%). A alfaiataria vira "conjuntos de alfaiataria de entrada", vendidos de R$ 130 a R$ 150.** | 10/12/2026 |
+| 8 | Horário de funcionamento | **Segunda a sexta, das 8h às 17h; sábado, das 8h às 14h.** | 10/12/2026 |
+| 9 | Imóvel | **Padrão de energia trifásico. Piso e forro prontos.** Pé-direito, janelas e pontos elétricos e hidráulicos ainda não foram informados. | 10/12/2026 |
+| 10 | Crediário | **Não. Só cartão (parcelado em até 5x) e Pix/dinheiro.** | 10/12/2026 |
 
 ## Outras informações do dono
 
-(acrescente aqui qualquer coisa que mude o plano)
+- O dono quer o trabalho feito por partes: (1) perguntas; (2) verificação dos agentes, para testar o que cada um faz; (3) fluxo de funcionamento; (4) plano de negócio com tudo o que é preciso, passo a passo, para abrir a loja.
+- Fornecedores: só de moda feminina, com a quantidade de peças de cada tipo.
