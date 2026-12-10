@@ -16,6 +16,9 @@
 | 8 | Horário de funcionamento | **Segunda a sexta, das 8h às 17h; sábado, das 8h às 14h.** | 10/12/2026 |
 | 9 | Imóvel | **Padrão de energia trifásico. Piso e forro prontos.** Pé-direito, janelas e pontos elétricos e hidráulicos ainda não foram informados. | 10/12/2026 |
 | 10 | Crediário | **Não. Só cartão (parcelado em até 5x) e Pix/dinheiro.** | 10/12/2026 |
+| 11 | Equipe depois do teste do Agente 5 (a gerente leva o equilíbrio a 5,8 vendas/dia) | **Manter gerente CLT + vendedora CLT desde o início.** | 10/12/2026 |
+| 12 | Contador começar a abertura em dezembro? | **Sim. O contador pede a consulta de viabilidade na prefeitura ainda em dezembro (meta 18/12/2026).** | 10/12/2026 |
+| 13 | Mobiliário: versão recomendada (R$ 36,6 mil) ou com seminovos? | **Tudo novo, comprando pela internet onde tiver o melhor preço com qualidade média.** Nada de seminovo. O Agente 2 deve refazer a lista com preços pesquisados em lojas on-line. | 10/12/2026 |
 
 ## Outras informações do dono
 

@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320mm" height="640mm" viewBox="0 0 1600 3200">
+<rect x="0" y="0" width="1600" height="3200" fill="#ffffff"/>
+<text x="40" y="60" font-size="30" font-weight="bold" font-family="Arial" fill="#222">PLANTA-BAIXA DE LAYOUT — loja de moda feminina, Canindé (CE)</text>
+<text x="40" y="100" font-size="18" font-family="Arial" fill="#444">Escala 1:50 quando impresso em 320 × 640 mm (1 unidade do desenho = 1 cm real). Cotas em metros. Agente 2 · Design · 10/12/2026 · versão 1</text>
+<text x="40" y="130" font-size="18" font-family="Arial" fill="#a33">[PREMISSA] porta 0,30–2,70 m e pilastra 2,70–3,00 m medidas sobre o desenho do dono; conferir em obra antes de encomendar marcenaria.</text>
+<rect x="300.0" y="2600.0" width="300.0" height="300.0" fill="#fde2e4" fill-opacity="0.45" stroke="none" stroke-width="2" rx="0"/>
+<text x="145.0" y="2750.0" font-size="15" text-anchor="middle" fill="#444" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 145.0 2750.0)">Z1 Descompressão</text>
+<line x1="210.0" y1="2900.0" x2="300.0" y2="2900.0" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="300.0" y="2350.0" width="600.0" height="250.0" fill="#ffd6a5" fill-opacity="0.45" stroke="none" stroke-width="2" rx="0"/>
+<text x="145.0" y="2475.0" font-size="15" text-anchor="middle" fill="#444" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 145.0 2475.0)">Z2 Novidades</text>
+<line x1="210.0" y1="2600.0" x2="300.0" y2="2600.0" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="300.0" y="1950.0" width="600.0" height="400.0" fill="#fdffb6" fill-opacity="0.45" stroke="none" stroke-width="2" rx="0"/>
+<text x="145.0" y="2150.0" font-size="15" text-anchor="middle" fill="#444" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 145.0 2150.0)">Z3 Casual e jeans</text>
+<line x1="210.0" y1="2350.0" x2="300.0" y2="2350.0" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="300.0" y="1650.0" width="600.0" height="300.0" fill="#caffbf" fill-opacity="0.45" stroke="none" stroke-width="2" rx="0"/>
+<text x="145.0" y="1800.0" font-size="15" text-anchor="middle" fill="#444" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 145.0 1800.0)">Z4 Vestidos e conjuntos</text>
+<line x1="210.0" y1="1950.0" x2="300.0" y2="1950.0" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="300.0" y="1450.0" width="600.0" height="200.0" fill="#9bf6ff" fill-opacity="0.45" stroke="none" stroke-width="2" rx="0"/>
+<text x="145.0" y="1550.0" font-size="15" text-anchor="middle" fill="#444" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 145.0 1550.0)">Z5 Plus size / modesta / trabalho</text>
+<line x1="210.0" y1="1650.0" x2="300.0" y2="1650.0" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="300.0" y="1140.0" width="600.0" height="310.0" fill="#a0c4ff" fill-opacity="0.45" stroke="none" stroke-width="2" rx="0"/>
+<text x="145.0" y="1295.0" font-size="15" text-anchor="middle" fill="#444" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 145.0 1295.0)">Z6 Acessórios, caixa, promoção</text>
+<line x1="210.0" y1="1450.0" x2="300.0" y2="1450.0" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="300.0" y="600.0" width="600.0" height="540.0" fill="#e3d5ff" fill-opacity="0.45" stroke="none" stroke-width="2" rx="0"/>
+<text x="145.0" y="870.0" font-size="15" text-anchor="middle" fill="#444" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 145.0 870.0)">Z7 Provadores, estoque, WC</text>
+<line x1="210.0" y1="1140.0" x2="300.0" y2="1140.0" stroke="#999" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="600.0" y="2780.0" width="300.0" height="120.0" fill="#ffadad" fill-opacity="0.5" stroke="none" stroke-width="2" rx="0"/>
+<line x1="300.0" y1="2900.0" x2="300.0" y2="600.0" stroke="#000" stroke-width="16"/>
+<line x1="900.0" y1="2900.0" x2="900.0" y2="300.0" stroke="#000" stroke-width="16"/>
+<line x1="300.0" y1="600.0" x2="700.0" y2="600.0" stroke="#000" stroke-width="16"/>
+<line x1="700.0" y1="600.0" x2="700.0" y2="300.0" stroke="#000" stroke-width="16"/>
+<line x1="700.0" y1="300.0" x2="900.0" y2="300.0" stroke="#000" stroke-width="16"/>
+<line x1="700.0" y1="600.0" x2="745.0" y2="600.0" stroke="#000" stroke-width="8"/>
+<line x1="815.0" y1="600.0" x2="900.0" y2="600.0" stroke="#000" stroke-width="8"/>
+<path d="M 745.0 600 A 70 70 0 0 0 815.0 530.0" fill="none" stroke="#555" stroke-width="1.5"/>
+<line x1="815.0" y1="600.0" x2="815.0" y2="530.0" stroke="#555" stroke-width="1.5"/>
+<text x="800.0" y="420.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">WC 2,00 × 3,00</text>
+<text x="800.0" y="460.0" font-size="13" text-anchor="middle" fill="#a33" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">porta atual ≈0,70</text>
+<text x="800.0" y="490.0" font-size="13" text-anchor="middle" fill="#a33" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">ampliar p/ 0,80 livre</text>
+<line x1="300.0" y1="2900.0" x2="330.0" y2="2900.0" stroke="#000" stroke-width="16"/>
+<rect x="570.0" y="2865.0" width="30.0" height="35.0" fill="#000" fill-opacity="1" stroke="#000" stroke-width="1" rx="0"/>
+<text x="585.0" y="2955.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">pilastra</text>
+<line x1="330.0" y1="2900.0" x2="570.0" y2="2900.0" stroke="#6a9fd8" stroke-width="4" stroke-dasharray="12,6"/>
+<text x="450.0" y="2930.0" font-size="15" text-anchor="middle" fill="#2a5d9f" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">PORTA 2,40 (vidro)</text>
+<line x1="600.0" y1="2900.0" x2="900.0" y2="2900.0" stroke="#2a8fbd" stroke-width="10"/>
+<text x="750.0" y="2930.0" font-size="13" text-anchor="middle" fill="#2a8fbd" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">VIDRO DA VITRINE 3,00 [depende de engenheiro]</text>
+<line x1="600.0" y1="2900.0" x2="600.0" y2="2600.0" stroke="#000" stroke-width="16"/>
+<line x1="600.0" y1="2600.0" x2="790.0" y2="2600.0" stroke="#000" stroke-width="16"/>
+<line x1="870.0" y1="2600.0" x2="900.0" y2="2600.0" stroke="#000" stroke-width="16"/>
+<path d="M 790.0 2600 A 80 80 0 0 1 870.0 2680.0" fill="none" stroke="#555" stroke-width="1.5"/>
+<line x1="790.0" y1="2600.0" x2="790.0" y2="2680.0" stroke="#555" stroke-width="1.5"/>
+<line x1="600.0" y1="2775.0" x2="900.0" y2="2775.0" stroke="#888" stroke-width="5"/>
+<line x1="610.0" y1="2775.0" x2="680.0" y2="2775.0" stroke="#fff" stroke-width="6"/>
+<rect x="605.0" y="2785.0" width="290.0" height="110.0" fill="#ffffff" fill-opacity="0.6" stroke="#c55" stroke-width="2" rx="0"/>
+<text x="750.0" y="2800.0" font-size="13" text-anchor="middle" fill="#a33" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">VITRINE 3,00 × 1,20 — tablado h 0,30</text>
+<circle cx="670.0" cy="2845.0" r="22.0" fill="#f4c2c2" fill-opacity="1" stroke="#a33" stroke-width="2"/>
+<circle cx="750.0" cy="2845.0" r="22.0" fill="#f4c2c2" fill-opacity="1" stroke="#a33" stroke-width="2"/>
+<circle cx="830.0" cy="2845.0" r="22.0" fill="#f4c2c2" fill-opacity="1" stroke="#a33" stroke-width="2"/>
+<text x="750.0" y="2875.0" font-size="12" text-anchor="middle" fill="#a33" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">3 manequins (1 plus size)</text>
+<text x="750.0" y="2665.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">APOIO DA EQUIPE 3,00 × 1,70</text>
+<text x="750.0" y="2695.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">armário, mesa, embalagens,</text>
+<text x="750.0" y="2720.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">material de vitrine</text>
+<text x="645.0" y="2760.0" font-size="11" text-anchor="middle" fill="#666" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">passagem</text>
+<line x1="300.0" y1="1140.0" x2="490.0" y2="1140.0" stroke="#7a7a7a" stroke-width="10"/>
+<line x1="490.0" y1="1140.0" x2="490.0" y2="600.0" stroke="#7a7a7a" stroke-width="10"/>
+<line x1="490.0" y1="1140.0" x2="680.0" y2="1140.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="680.0" y1="1140.0" x2="680.0" y2="1115.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="680.0" y1="1015.0" x2="680.0" y2="950.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="490.0" y1="950.0" x2="680.0" y2="950.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="490.0" y1="833.0" x2="620.0" y2="833.0" stroke="#7a7a7a" stroke-width="6"/>
+<line x1="490.0" y1="717.0" x2="620.0" y2="717.0" stroke="#7a7a7a" stroke-width="6"/>
+<line x1="395.0" y1="1140.0" x2="475.0" y2="1140.0" stroke="#fff" stroke-width="12"/>
+<path d="M 395.0 1139.9999999999998 A 80 80 0 0 1 475.0 1060.0000000000002" fill="none" stroke="#555" stroke-width="1.5"/>
+<line x1="395.0" y1="1140.0" x2="395.0" y2="1060.0" stroke="#555" stroke-width="1.5"/>
+<line x1="620.0" y1="940.0" x2="620.0" y2="843.0" stroke="#c0507a" stroke-width="4" stroke-dasharray="6,3"/>
+<line x1="620.0" y1="823.0" x2="620.0" y2="727.0" stroke="#c0507a" stroke-width="4" stroke-dasharray="6,3"/>
+<line x1="620.0" y1="707.0" x2="620.0" y2="610.0" stroke="#c0507a" stroke-width="4" stroke-dasharray="6,3"/>
+<line x1="680.0" y1="1115.0" x2="680.0" y2="1015.0" stroke="#c0507a" stroke-width="5" stroke-dasharray="6,3"/>
+<text x="555.0" y="890.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">P1</text>
+<text x="555.0" y="775.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">P2</text>
+<text x="555.0" y="660.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">P3</text>
+<text x="555.0" y="920.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">int. 1,07×1,25</text>
+<text x="585.0" y="1025.0" font-size="14" text-anchor="middle" fill="#7a1f4a" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">P4 ACESSÍVEL</text>
+<text x="585.0" y="1055.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">int. 1,80 × 1,80</text>
+<circle cx="585.0" cy="1045.0" r="75.0" fill="none" fill-opacity="1" stroke="#2b9348" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="395.0" y="840.0" font-size="17" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">ESTOQUE</text>
+<text x="395.0" y="875.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">1,90 × 5,40</text>
+<text x="395.0" y="900.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">≈10 m²</text>
+<rect x="302.0" y="1028.0" width="40.0" height="92.0" fill="#d9d9d9" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<rect x="302.0" y="928.0" width="40.0" height="92.0" fill="#d9d9d9" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<rect x="302.0" y="828.0" width="40.0" height="92.0" fill="#d9d9d9" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<rect x="302.0" y="728.0" width="40.0" height="92.0" fill="#d9d9d9" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<rect x="302.0" y="628.0" width="40.0" height="92.0" fill="#d9d9d9" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<text x="322.0" y="615.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle"></text>
+<rect x="430.0" y="895.0" width="55.0" height="150.0" fill="#eee" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<text x="457.0" y="970.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 457.0 970.0)">arara</text>
+<rect x="430.0" y="610.0" width="55.0" height="140.0" fill="#eee" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<text x="457.0" y="680.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 457.0 680.0)">bancada</text>
+<text x="322.0" y="800.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 322.0 800.0)">5 estantes aço 0,92×0,40</text>
+<rect x="535.0" y="1140.0" width="100.0" height="12.0" fill="#bfe3ff" fill-opacity="1" stroke="#2a5d9f" stroke-width="2" rx="0"/>
+<text x="585.0" y="1175.0" font-size="12" text-anchor="middle" fill="#2a5d9f" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">ESPELHO FOCAL 1,00×2,00 + neon</text>
+<text x="580.0" y="1200.0" font-size="11" text-anchor="middle" fill="#7a1f4a" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">parede de destaque em cor forte (estoque + P4)</text>
+<circle cx="870.0" cy="1000.0" r="22.0" fill="#f7d6e0" fill-opacity="1" stroke="#c0507a" stroke-width="2"/>
+<circle cx="870.0" cy="900.0" r="22.0" fill="#f7d6e0" fill-opacity="1" stroke="#c0507a" stroke-width="2"/>
+<text x="800.0" y="950.0" font-size="12" text-anchor="middle" fill="#7a1f4a" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">espera: 2 puffs</text>
+<circle cx="790.0" cy="690.0" r="75.0" fill="none" fill-opacity="1" stroke="#2b9348" stroke-width="1.5" stroke-dasharray="8,5"/>
+<text x="790.0" y="690.0" font-size="12" text-anchor="middle" fill="#2b9348" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">giro Ø1,50</text>
+<rect x="300.0" y="2350.0" width="12.0" height="250.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="312.0" y="2350.0" width="43.0" height="250.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="334.0" y="2475.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 334.0 2475.0)">Novidades / tendência 2,5 m</text>
+<rect x="300.0" y="1950.0" width="12.0" height="400.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="312.0" y="1950.0" width="43.0" height="400.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="334.0" y="2150.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 334.0 2150.0)">Blusas e regatas 4,0 m (2 alturas)</text>
+<rect x="300.0" y="1650.0" width="12.0" height="300.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="312.0" y="1650.0" width="43.0" height="300.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="334.0" y="1800.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 334.0 1800.0)">Vestidos 3,0 m</text>
+<rect x="300.0" y="1350.0" width="12.0" height="300.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="312.0" y="1350.0" width="43.0" height="300.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="334.0" y="1500.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 334.0 1500.0)">PLUS SIZE 3,0 m</text>
+<rect x="300.0" y="1150.0" width="12.0" height="200.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="312.0" y="1150.0" width="43.0" height="200.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="334.0" y="1250.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 334.0 1250.0)">Moda modesta 2,0 m</text>
+<rect x="888.0" y="2350.0" width="12.0" height="250.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="845.0" y="2350.0" width="43.0" height="250.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="866.0" y="2475.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 866.0 2475.0)">Novidades 2,5 m</text>
+<rect x="888.0" y="2050.0" width="12.0" height="300.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="845.0" y="2050.0" width="43.0" height="300.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="866.0" y="2200.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 866.0 2200.0)">Jeans e calças 3,0 m</text>
+<rect x="888.0" y="1900.0" width="12.0" height="150.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="845.0" y="1900.0" width="43.0" height="150.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="866.0" y="1975.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 866.0 1975.0)">Shorts e saias 1,5</text>
+<rect x="888.0" y="1700.0" width="12.0" height="200.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="845.0" y="1700.0" width="43.0" height="200.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="866.0" y="1800.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 866.0 1800.0)">Conjuntos casuais 2,0</text>
+<rect x="888.0" y="1520.0" width="12.0" height="180.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="845.0" y="1520.0" width="43.0" height="180.0" fill="#f2c6d0" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="866.0" y="1610.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 866.0 1610.0)">Alfaiataria 1,8</text>
+<rect x="860.0" y="1450.0" width="40.0" height="70.0" fill="#ffe8a3" fill-opacity="1" stroke="#a67c00" stroke-width="1.5" rx="0"/>
+<text x="880.0" y="1485.0" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 880.0 1485.0)">nichos</text>
+<text x="825.0" y="1485.0" font-size="11" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 825.0 1485.0)">ACESSÓRIOS</text>
+<rect x="888.0" y="1060.0" width="12.0" height="180.0" fill="#b5838d" fill-opacity="1" stroke="none" stroke-width="2" rx="0"/>
+<rect x="845.0" y="1060.0" width="43.0" height="180.0" fill="#ffb3b3" fill-opacity="0.8" stroke="#b5838d" stroke-width="1" rx="0" stroke-dasharray="5,4"/>
+<text x="866.0" y="1150.0" font-size="12" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 866.0 1150.0)">PROMO 1,8 m</text>
+<rect x="765.0" y="1250.0" width="55.0" height="200.0" fill="#d4a373" fill-opacity="1" stroke="#6b4423" stroke-width="2" rx="0"/>
+<rect x="765.0" y="1360.0" width="55.0" height="90.0" fill="#e9c46a" fill-opacity="1" stroke="#6b4423" stroke-width="1" rx="0"/>
+<text x="792.0" y="1305.0" font-size="13" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 792.0 1305.0)">CAIXA</text>
+<text x="792.0" y="1405.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 792.0 1405.0)">h 0,80</text>
+<text x="860.0" y="1350.0" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 860.0 1350.0)">atendente</text>
+<rect x="300.0" y="2680.0" width="8.0" height="160.0" fill="#bfe3ff" fill-opacity="1" stroke="#2a5d9f" stroke-width="1" rx="0"/>
+<text x="330.0" y="2760.0" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 330.0 2760.0)">espelho + logo</text>
+<circle cx="600.0" cy="2540.0" r="45.0" fill="#ffe0e9" fill-opacity="1" stroke="#c0507a" stroke-width="2"/>
+<circle cx="582.0" cy="2540.0" r="18.0" fill="#f4c2c2" fill-opacity="1" stroke="#a33" stroke-width="1"/>
+<circle cx="618.0" cy="2540.0" r="18.0" fill="#f4c2c2" fill-opacity="1" stroke="#a33" stroke-width="1"/>
+<text x="600.0" y="2482.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle"></text>
+<text x="690.0" y="2540.0" font-size="11" text-anchor="start" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">2 manequins</text>
+<rect x="560.0" y="2300.0" width="80.0" height="140.0" fill="#e9d8a6" fill-opacity="1" stroke="#6b4423" stroke-width="2" rx="0"/>
+<text x="600.0" y="2370.0" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 600.0 2370.0)">MESA 1 novidades</text>
+<rect x="560.0" y="2060.0" width="80.0" height="140.0" fill="#e9d8a6" fill-opacity="1" stroke="#6b4423" stroke-width="2" rx="0"/>
+<text x="600.0" y="2130.0" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 600.0 2130.0)">MESA 2 jeans</text>
+<rect x="552.0" y="1860.0" width="96.0" height="120.0" fill="#eeeeee" fill-opacity="1" stroke="#555" stroke-width="2" rx="0"/>
+<line x1="575.0" y1="1975.0" x2="575.0" y2="1865.0" stroke="#555" stroke-width="3"/>
+<line x1="625.0" y1="1975.0" x2="625.0" y2="1865.0" stroke="#555" stroke-width="3"/>
+<text x="600.0" y="1920.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 600.0 1920.0)">arara dupla</text>
+<circle cx="600.0" cy="1795.0" r="30.0" fill="#f4c2c2" fill-opacity="1" stroke="#a33" stroke-width="2"/>
+<text x="660.0" y="1795.0" font-size="11" text-anchor="start" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">manequim</text>
+<rect x="552.0" y="1610.0" width="96.0" height="120.0" fill="#eeeeee" fill-opacity="1" stroke="#555" stroke-width="2" rx="0"/>
+<line x1="575.0" y1="1725.0" x2="575.0" y2="1615.0" stroke="#555" stroke-width="3"/>
+<line x1="625.0" y1="1725.0" x2="625.0" y2="1615.0" stroke="#555" stroke-width="3"/>
+<text x="600.0" y="1670.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 600.0 1670.0)">arara plus/mod.</text>
+<circle cx="600.0" cy="1540.0" r="30.0" fill="#f4c2c2" fill-opacity="1" stroke="#a33" stroke-width="2"/>
+<text x="660.0" y="1540.0" font-size="11" text-anchor="start" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">manequim plus</text>
+<circle cx="600.0" cy="1375.0" r="45.0" fill="#ffb3b3" fill-opacity="1" stroke="#c00" stroke-width="2"/>
+<text x="600.0" y="1375.0" font-size="10" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">GIRATÓRIA</text>
+<text x="600.0" y="1395.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">promo</text>
+<line x1="455.0" y1="2800.0" x2="455.0" y2="1220.0" stroke="#2b9348" stroke-width="3" stroke-dasharray="18,10"/>
+<line x1="745.0" y1="2570.0" x2="745.0" y2="1220.0" stroke="#2b9348" stroke-width="3" stroke-dasharray="18,10"/>
+<line x1="455.0" y1="1220.0" x2="740.0" y2="1180.0" stroke="#2b9348" stroke-width="3" stroke-dasharray="18,10"/>
+<line x1="740.0" y1="1180.0" x2="760.0" y2="760.0" stroke="#2b9348" stroke-width="3" stroke-dasharray="18,10"/>
+<polygon points="750.0,760.0 770.0,760.0 760.0,738.0" fill="#2b9348"/>
+<text x="455.0" y="2200.0" font-size="10" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle"></text>
+<line x1="355.0" y1="2010.0" x2="552.0" y2="2010.0" stroke="#555" stroke-width="1.5"/>
+<line x1="355.0" y1="2018.0" x2="355.0" y2="2002.0" stroke="#555" stroke-width="1.5"/>
+<line x1="552.0" y1="2018.0" x2="552.0" y2="2002.0" stroke="#555" stroke-width="1.5"/>
+<text x="453.5" y="2024.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">2,00 livre</text>
+<line x1="648.0" y1="1810.0" x2="845.0" y2="1810.0" stroke="#555" stroke-width="1.5"/>
+<line x1="648.0" y1="1818.0" x2="648.0" y2="1802.0" stroke="#555" stroke-width="1.5"/>
+<line x1="845.0" y1="1818.0" x2="845.0" y2="1802.0" stroke="#555" stroke-width="1.5"/>
+<text x="746.5" y="1824.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">2,00 livre</text>
+<line x1="355.0" y1="1340.0" x2="555.0" y2="1340.0" stroke="#555" stroke-width="1.5"/>
+<line x1="355.0" y1="1348.0" x2="355.0" y2="1332.0" stroke="#555" stroke-width="1.5"/>
+<line x1="555.0" y1="1348.0" x2="555.0" y2="1332.0" stroke="#555" stroke-width="1.5"/>
+<text x="455.0" y="1354.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle"></text>
+<text x="455.0" y="1325.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">2,00 livre</text>
+<line x1="680.0" y1="1100.0" x2="845.0" y2="1100.0" stroke="#555" stroke-width="1.5"/>
+<line x1="680.0" y1="1108.0" x2="680.0" y2="1092.0" stroke="#555" stroke-width="1.5"/>
+<line x1="845.0" y1="1108.0" x2="845.0" y2="1092.0" stroke="#555" stroke-width="1.5"/>
+<text x="762.5" y="1114.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">1,65</text>
+<line x1="300.0" y1="2630.0" x2="600.0" y2="2630.0" stroke="#555" stroke-width="1.5"/>
+<line x1="300.0" y1="2638.0" x2="300.0" y2="2622.0" stroke="#555" stroke-width="1.5"/>
+<line x1="600.0" y1="2638.0" x2="600.0" y2="2622.0" stroke="#555" stroke-width="1.5"/>
+<text x="450.0" y="2644.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">3,00 livre (entrada)</text>
+<text x="455.0" y="1700.0" font-size="13" text-anchor="middle" fill="#2b9348" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 455.0 1700.0)">ROTA ACESSÍVEL</text>
+<text x="745.0" y="2180.0" font-size="13" text-anchor="middle" fill="#2b9348" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 745.0 2180.0)">CORREDOR PRINCIPAL ≥1,50</text>
+<line x1="300.0" y1="3035.0" x2="900.0" y2="3035.0" stroke="#555" stroke-width="1.5"/>
+<line x1="300.0" y1="3043.0" x2="300.0" y2="3027.0" stroke="#555" stroke-width="1.5"/>
+<line x1="900.0" y1="3043.0" x2="900.0" y2="3027.0" stroke="#555" stroke-width="1.5"/>
+<text x="600.0" y="3049.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">6,00</text>
+<line x1="330.0" y1="3000.0" x2="570.0" y2="3000.0" stroke="#555" stroke-width="1.5"/>
+<line x1="330.0" y1="3008.0" x2="330.0" y2="2992.0" stroke="#555" stroke-width="1.5"/>
+<line x1="570.0" y1="3008.0" x2="570.0" y2="2992.0" stroke="#555" stroke-width="1.5"/>
+<text x="450.0" y="3014.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">2,40</text>
+<line x1="600.0" y1="2970.0" x2="900.0" y2="2970.0" stroke="#555" stroke-width="1.5"/>
+<line x1="600.0" y1="2978.0" x2="600.0" y2="2962.0" stroke="#555" stroke-width="1.5"/>
+<line x1="900.0" y1="2978.0" x2="900.0" y2="2962.0" stroke="#555" stroke-width="1.5"/>
+<text x="750.0" y="2984.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">3,00</text>
+<line x1="240.0" y1="2900.0" x2="240.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="232.0" y1="2900.0" x2="248.0" y2="2900.0" stroke="#555" stroke-width="1.5"/>
+<line x1="232.0" y1="600.0" x2="248.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<text x="224.0" y="1750.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 224.0 1750.0)">23,00</text>
+<line x1="960.0" y1="600.0" x2="960.0" y2="300.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="600.0" x2="968.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="300.0" x2="968.0" y2="300.0" stroke="#555" stroke-width="1.5"/>
+<text x="976.0" y="450.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 976.0 450.0)">3,00</text>
+<line x1="960.0" y1="2900.0" x2="960.0" y2="2600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="2900.0" x2="968.0" y2="2900.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="2600.0" x2="968.0" y2="2600.0" stroke="#555" stroke-width="1.5"/>
+<text x="976.0" y="2750.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 976.0 2750.0)">3,00</text>
+<line x1="960.0" y1="1140.0" x2="960.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="1140.0" x2="968.0" y2="1140.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="600.0" x2="968.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<text x="976.0" y="870.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 976.0 870.0)">5,40</text>
+<line x1="960.0" y1="2600.0" x2="960.0" y2="1140.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="2600.0" x2="968.0" y2="2600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="1140.0" x2="968.0" y2="1140.0" stroke="#555" stroke-width="1.5"/>
+<text x="976.0" y="1870.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 976.0 1870.0)">14,60 de exposição</text>
+<text x="600.0" y="3090.0" font-size="18" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">↑ RUA / CALÇADA — entrada principal</text>
+<rect x="1000" y="260" width="580" height="1250" fill="#fafafa" stroke="#999"/>
+<text x="1020" y="290" font-size="22" font-weight="bold" font-family="Arial">LEGENDA</text>
+<rect x="1020" y="330" width="40" height="24" fill="#000" stroke="#555"/>
+<text x="1075" y="348" font-size="17" font-family="Arial" fill="#222">Parede existente (não mexer)</text>
+<rect x="1020" y="372" width="40" height="24" fill="#7a7a7a" stroke="#555"/>
+<text x="1075" y="390" font-size="17" font-family="Arial" fill="#222">Drywall novo (estoque e provadores)</text>
+<rect x="1020" y="414" width="40" height="24" fill="#2a8fbd" stroke="#555"/>
+<text x="1075" y="432" font-size="17" font-family="Arial" fill="#222">Vidro proposto na vitrine (engenheiro)</text>
+<rect x="1020" y="456" width="40" height="24" fill="#f2c6d0" stroke="#555"/>
+<text x="1075" y="474" font-size="17" font-family="Arial" fill="#222">Exposição de parede (canaletado/cremalheira, prof. 0,55)</text>
+<rect x="1020" y="498" width="40" height="24" fill="#e9d8a6" stroke="#555"/>
+<text x="1075" y="516" font-size="17" font-family="Arial" fill="#222">Mesas-ilha MDF 1,40 × 0,80</text>
+<rect x="1020" y="540" width="40" height="24" fill="#eeeeee" stroke="#555"/>
+<text x="1075" y="558" font-size="17" font-family="Arial" fill="#222">Arara de chão dupla 1,20 m</text>
+<circle cx="1040" cy="594" r="12" fill="#f4c2c2" stroke="#555"/>
+<text x="1075" y="600" font-size="17" font-family="Arial" fill="#222">Manequim</text>
+<rect x="1020" y="624" width="40" height="24" fill="#ffb3b3" stroke="#555"/>
+<text x="1075" y="642" font-size="17" font-family="Arial" fill="#222">Promoção (arara giratória e parede)</text>
+<rect x="1020" y="666" width="40" height="24" fill="#d4a373" stroke="#555"/>
+<text x="1075" y="684" font-size="17" font-family="Arial" fill="#222">Balcão de caixa (trecho baixo h 0,80)</text>
+<line x1="1020" y1="720" x2="1060" y2="720" stroke="#c0507a" stroke-width="4" stroke-dasharray="10,6"/>
+<text x="1075" y="726" font-size="17" font-family="Arial" fill="#222">Cortina de provador</text>
+<line x1="1020" y1="762" x2="1060" y2="762" stroke="#2b9348" stroke-width="4" stroke-dasharray="10,6"/>
+<text x="1075" y="768" font-size="17" font-family="Arial" fill="#222">Circulação / rota acessível / giro Ø1,50</text>
+<rect x="1020" y="792" width="40" height="24" fill="#bfe3ff" stroke="#555"/>
+<text x="1075" y="810" font-size="17" font-family="Arial" fill="#222">Espelho</text>
+<rect x="1020" y="834" width="40" height="24" fill="#d9d9d9" stroke="#555"/>
+<text x="1075" y="852" font-size="17" font-family="Arial" fill="#222">Estante de aço</text>
+<text x="1020" y="930" font-size="16" font-family="Arial" fill="#333" font-weight="bold">ZONAS (frente → fundo):</text>
+<text x="1020" y="960" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Z1 0–3 m descompressão (sem produto)</text>
+<text x="1020" y="990" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Z2 3–5,5 m novidades</text>
+<text x="1020" y="1020" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Z3 5,5–9,5 m casual e jeans</text>
+<text x="1020" y="1050" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Z4 9,5–12,5 m vestidos e conjuntos</text>
+<text x="1020" y="1080" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Z5 12,5–14,5 m plus size, modesta, alfaiataria</text>
+<text x="1020" y="1110" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Z6 14,5–17,6 m acessórios, caixa, promoção</text>
+<text x="1020" y="1140" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Z7 17,6–23 m provadores, estoque, WC</text>
+<text x="1020" y="1170" font-size="16" font-family="Arial" fill="#333" font-weight="normal"></text>
+<text x="1020" y="1200" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Vitrine: cômodo da frente, 3,00 × 1,20;</text>
+<text x="1020" y="1230" font-size="16" font-family="Arial" fill="#333" font-weight="normal">resto do cômodo = apoio da equipe.</text>
+<text x="1020" y="1260" font-size="16" font-family="Arial" fill="#333" font-weight="normal"></text>
+<text x="1020" y="1290" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Corredores laterais: ~2,00 m livres; o</text>
+<text x="1020" y="1320" font-size="16" font-family="Arial" fill="#333" font-weight="normal">mínimo exigido no projeto é 1,50 m.</text>
+<text x="1020" y="1350" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Ilhas centrais com 0,96 m de largura e</text>
+<text x="1020" y="1380" font-size="16" font-family="Arial" fill="#333" font-weight="normal">altura máxima de 1,40 m (visão do caixa até a porta).</text>
+<rect x="1020" y="3080" width="100" height="16" fill="#000" stroke="#000"/>
+<text x="1020" y="3120" font-size="16" font-family="Arial">0</text>
+<rect x="1120" y="3080" width="100" height="16" fill="#fff" stroke="#000"/>
+<text x="1120" y="3120" font-size="16" font-family="Arial">1</text>
+<rect x="1220" y="3080" width="100" height="16" fill="#000" stroke="#000"/>
+<text x="1220" y="3120" font-size="16" font-family="Arial">2</text>
+<rect x="1320" y="3080" width="100" height="16" fill="#fff" stroke="#000"/>
+<text x="1320" y="3120" font-size="16" font-family="Arial">3</text>
+<rect x="1420" y="3080" width="100" height="16" fill="#000" stroke="#000"/>
+<text x="1420" y="3120" font-size="16" font-family="Arial">4</text>
+<text x="1520" y="3120" font-size="16" font-family="Arial">5 m</text>
+<text x="1020" y="3065" font-size="16" font-family="Arial">Escala gráfica (1:50 no papel 320 × 640 mm)</text>
+</svg>

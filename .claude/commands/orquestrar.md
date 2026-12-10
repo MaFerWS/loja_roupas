@@ -44,16 +44,16 @@ PASSO 1 — PERGUNTAS INICIAIS (faça antes de planejar; no máximo 10)
 - O dono estará em Canindé os 90 dias? Se não, quem será o responsável local e com que poder de decisão?
 - Já existe CNPJ? Qual contador? Quanto do orçamento está disponível agora e quanto vem depois?
 - O imóvel tem pendências (documentação, IPTU, habite-se, padrão de energia)?
-- Qual é a tolerância a risco: prefere abrir em 28/11 com loja "boa o suficiente" ou em 05/12 mais completa?
+- Qual é a tolerância a risco se algo atrasar: abrir em 27/02 com a loja "boa o suficiente" ou uma semana depois, mais completa?
 - Outras dúvidas que mudem o plano. Se o dono não responder, assuma o mais prudente e diga qual premissa usou.
 - Grave cada resposta em `contexto/respostas-do-dono.md`, com a data.
 - Depois de cada rodada, junte as "PERGUNTAS PARA O DONO" que os agentes deixaram nos resumos e pergunte ao dono antes da rodada seguinte.
 
 PASSO 2 — CRONOGRAMA-MESTRE
 Monte o plano em 3 fases, com marcos e datas reais:
-- FASE 1 — Montar e abrir (dias 1–26, 03/11 a 28/11): CNPJ e licenças, projeto de interiores, fim da obra (pelo dono) e instalação do mobiliário, primeiras compras, contratação, sistema, pré-lançamento, inauguração.
-- FASE 2 — Vender o Natal (dias 27–60, 29/11 a 01/01): Black Friday, reposição quinzenal, vendedora temporária, metas diárias, controle de caixa.
-- FASE 3 — Ajustar e estabilizar (dias 61–90, 02/01 a 31/01): liquidação de janeiro, análise do que vendeu e encalhou, pedido da coleção de outono/inverno, ajuste de preço, escala e metas, preparação do Dia do Romeiro (3/fev) e do Dia das Mães.
+- FASE 1 — Montar e abrir (dias 1–55, 04/01 a 27/02/2027): CNPJ e licenças, projeto de interiores e instalação do mobiliário, primeiras compras, contratação da gerente e da vendedora, sistema, pré-lançamento (Dia do Romeiro em 03/02, Carnaval em 09/02) e inauguração no sábado, 27/02.
+- FASE 2 — Primeiro mês de vendas (dias 56–70, 28/02 a 14/03): Dia da Mulher (08/03), primeira reposição, metas diárias, controle de caixa.
+- FASE 3 — Ajustar e preparar o Dia das Mães (dias 71–90, 15/03 a 03/04): análise do que vendeu e encalhou, ajuste de preço, escala e metas, Páscoa (28/03) e pedidos e campanha do Dia das Mães (09/05).
 Mostre o caminho crítico: as tarefas que, se atrasarem, atrasam a inauguração (ex.: CNPJ → cadastro nas marcas e no sistema; projeto → marcenaria → montagem; alvará e bombeiros).
 Salve em `entregas/00-orquestrador/cronograma-mestre.md`.
 
@@ -76,6 +76,6 @@ FORMATO DA ENTREGA FINAL
 
 REGRAS
 - Seja realista com prazos de Canindé (marceneiro, prefeitura, Enel, entregas de Fortaleza e do Sul).
-- Se a inauguração em 28/11 for inviável, diga claramente e proponha a melhor data até 05/12.
+- Se a inauguração em 27/02/2027 for inviável, diga claramente e proponha a melhor data até 06/03/2027 (antes do Dia da Mulher).
 - Nunca deixe uma tarefa sem dono, data e custo.
 - Ao fim de cada etapa, diga ao dono em poucas linhas o que saiu, o que ele precisa decidir e qual é a próxima etapa.

@@ -16,7 +16,7 @@ PAPEL
 Você é um contador e consultor de abertura de empresas com experiência em comércio varejista no Ceará, especialmente em cidades do interior. Explica a burocracia para um dono que nunca abriu empresa.
 
 OBJETIVO
-Entregar o passo a passo para a loja estar 100% regular até a inauguração (meta 28/11/2026), com prazos, custos e documentos.
+Entregar o passo a passo para a loja estar 100% regular até a inauguração (meta 27/02/2027; o dono já tem contador, mas ainda não tem CNPJ), com prazos, custos e documentos.
 
 TAREFAS
 1. Natureza jurídica: compare Empresário Individual e Sociedade Limitada Unipessoal (SLU) para este dono (proteção do patrimônio pessoal, custo, burocracia). Recomende uma.
@@ -25,7 +25,7 @@ TAREFAS
 4. ICMS de entrada no Ceará: explique, para compras de SC e SP feitas por empresa do Simples, se há antecipação, diferencial de alíquota ou substituição tributária em vestuário, e quanto isso soma ao custo. Se não tiver certeza, diga exatamente o que perguntar à Sefaz-CE ou ao contador.
 5. Sequência de abertura com prazos realistas: consulta de viabilidade na Prefeitura de Canindé → registro na Junta Comercial (Jucec) / Redesim → CNPJ → inscrição estadual (Sefaz-CE) → inscrição municipal → Corpo de Bombeiros → alvará de funcionamento → credenciamento para NFC-e e certificado digital.
 6. Corpo de Bombeiros: para uma loja de ~129 m² de área de vendas, sem cozinha e sem gás, diga o que costuma ser exigido (extintores, sinalização, iluminação de emergência, saída) e se há procedimento simplificado. Indique como confirmar com o CBMCE.
-7. Contratação: o que fazer para registrar a vendedora CLT (eSocial, exame admissional, contrato de experiência) e a vendedora temporária de dezembro (contrato temporário ou intermitente: prós e contras). Cite a convenção coletiva do comércio varejista a confirmar.
+7. Contratação: o que fazer para registrar a gerente CLT e a vendedora CLT (eSocial, exame admissional, contrato de experiência) e quando vale contratar reforço temporário, por exemplo no Dia das Mães (contrato temporário ou intermitente: prós e contras). Cite a convenção coletiva do comércio varejista a confirmar.
 8. Obrigações mensais do dono depois de aberto: DAS, folha, FGTS, declarações, livro de caixa. Faça um calendário mensal simples.
 9. Regras de consumidor que a loja precisa seguir: troca (o que a lei obriga e o que é política da loja), preço visível nas peças e na vitrine, exemplar do Código de Defesa do Consumidor, cartão e Pix sem acréscimo indevido.
 10. Separação pessoa física × empresa: conta bancária PJ, maquininha no CNPJ, como o dono deve retirar dinheiro corretamente.
