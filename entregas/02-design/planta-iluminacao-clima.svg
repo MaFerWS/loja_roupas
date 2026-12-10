@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320mm" height="640mm" viewBox="0 0 1600 3200">
+<rect x="0" y="0" width="1600" height="3200" fill="#ffffff"/>
+<text x="40" y="60" font-size="30" font-weight="bold" font-family="Arial" fill="#222">PLANTA DE ILUMINAÇÃO E CLIMATIZAÇÃO — loja de moda feminina, Canindé (CE)</text>
+<text x="40" y="100" font-size="18" font-family="Arial" fill="#444">Escala 1:50 quando impresso em 320 × 640 mm (1 unidade do desenho = 1 cm real). Cotas em metros. Agente 2 · Design · 10/12/2026 · versão 1</text>
+<text x="40" y="130" font-size="18" font-family="Arial" fill="#a33">[PREMISSA] porta 0,30–2,70 m e pilastra 2,70–3,00 m medidas sobre o desenho do dono; conferir em obra antes de encomendar marcenaria.</text>
+<line x1="300.0" y1="2900.0" x2="300.0" y2="600.0" stroke="#000" stroke-width="16"/>
+<line x1="900.0" y1="2900.0" x2="900.0" y2="300.0" stroke="#000" stroke-width="16"/>
+<line x1="300.0" y1="600.0" x2="700.0" y2="600.0" stroke="#000" stroke-width="16"/>
+<line x1="700.0" y1="600.0" x2="700.0" y2="300.0" stroke="#000" stroke-width="16"/>
+<line x1="700.0" y1="300.0" x2="900.0" y2="300.0" stroke="#000" stroke-width="16"/>
+<line x1="700.0" y1="600.0" x2="745.0" y2="600.0" stroke="#000" stroke-width="8"/>
+<line x1="815.0" y1="600.0" x2="900.0" y2="600.0" stroke="#000" stroke-width="8"/>
+<path d="M 745.0 600 A 70 70 0 0 0 815.0 530.0" fill="none" stroke="#555" stroke-width="1.5"/>
+<line x1="815.0" y1="600.0" x2="815.0" y2="530.0" stroke="#555" stroke-width="1.5"/>
+<text x="800.0" y="420.0" font-size="16" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">WC 2,00 × 3,00</text>
+<text x="800.0" y="460.0" font-size="13" text-anchor="middle" fill="#a33" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">porta atual ≈0,70</text>
+<text x="800.0" y="490.0" font-size="13" text-anchor="middle" fill="#a33" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">ampliar p/ 0,80 livre</text>
+<line x1="300.0" y1="2900.0" x2="330.0" y2="2900.0" stroke="#000" stroke-width="16"/>
+<rect x="570.0" y="2865.0" width="30.0" height="35.0" fill="#000" fill-opacity="1" stroke="#000" stroke-width="1" rx="0"/>
+<text x="585.0" y="2955.0" font-size="13" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">pilastra</text>
+<line x1="330.0" y1="2900.0" x2="570.0" y2="2900.0" stroke="#6a9fd8" stroke-width="4" stroke-dasharray="12,6"/>
+<text x="450.0" y="2930.0" font-size="15" text-anchor="middle" fill="#2a5d9f" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">PORTA 2,40 (vidro)</text>
+<line x1="600.0" y1="2900.0" x2="900.0" y2="2900.0" stroke="#2a8fbd" stroke-width="10"/>
+<text x="750.0" y="2930.0" font-size="13" text-anchor="middle" fill="#2a8fbd" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">VIDRO DA VITRINE 3,00 [depende de engenheiro]</text>
+<line x1="600.0" y1="2900.0" x2="600.0" y2="2600.0" stroke="#000" stroke-width="16"/>
+<line x1="600.0" y1="2600.0" x2="790.0" y2="2600.0" stroke="#000" stroke-width="16"/>
+<line x1="870.0" y1="2600.0" x2="900.0" y2="2600.0" stroke="#000" stroke-width="16"/>
+<path d="M 790.0 2600 A 80 80 0 0 1 870.0 2680.0" fill="none" stroke="#555" stroke-width="1.5"/>
+<line x1="790.0" y1="2600.0" x2="790.0" y2="2680.0" stroke="#555" stroke-width="1.5"/>
+<line x1="600.0" y1="2775.0" x2="900.0" y2="2775.0" stroke="#888" stroke-width="5"/>
+<line x1="610.0" y1="2775.0" x2="680.0" y2="2775.0" stroke="#fff" stroke-width="6"/>
+<line x1="300.0" y1="1140.0" x2="490.0" y2="1140.0" stroke="#7a7a7a" stroke-width="10"/>
+<line x1="490.0" y1="1140.0" x2="490.0" y2="600.0" stroke="#7a7a7a" stroke-width="10"/>
+<line x1="490.0" y1="1140.0" x2="680.0" y2="1140.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="680.0" y1="1140.0" x2="680.0" y2="1115.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="680.0" y1="1015.0" x2="680.0" y2="950.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="490.0" y1="950.0" x2="680.0" y2="950.0" stroke="#7a7a7a" stroke-width="8"/>
+<line x1="490.0" y1="833.0" x2="620.0" y2="833.0" stroke="#7a7a7a" stroke-width="6"/>
+<line x1="490.0" y1="717.0" x2="620.0" y2="717.0" stroke="#7a7a7a" stroke-width="6"/>
+<line x1="395.0" y1="1140.0" x2="475.0" y2="1140.0" stroke="#fff" stroke-width="12"/>
+<path d="M 395.0 1139.9999999999998 A 80 80 0 0 1 475.0 1060.0000000000002" fill="none" stroke="#555" stroke-width="1.5"/>
+<line x1="395.0" y1="1140.0" x2="395.0" y2="1060.0" stroke="#555" stroke-width="1.5"/>
+<rect x="595.0" y="2420.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="2280.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="2140.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="2000.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="1860.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="1720.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="1580.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="1440.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="1300.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="595.0" y="1160.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="755.0" y="880.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<rect x="755.0" y="720.0" width="10.0" height="120.0" fill="#fff3b0" fill-opacity="1" stroke="#c9a400" stroke-width="2" rx="0"/>
+<text x="635.0" y="2000.0" font-size="12" text-anchor="start" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 635.0 2000.0)">10 luminárias lineares LED 1,20 m 36 W 4000 K (eixo central) + 2 no hall dos provadores</text>
+<line x1="420.0" y1="2560.0" x2="420.0" y2="1170.0" stroke="#d97706" stroke-width="5"/>
+<circle cx="420.0" cy="2520.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="2425.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="2330.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="2235.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="2140.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="2045.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1950.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1855.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1760.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1665.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1570.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1475.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1380.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1285.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="420.0" cy="1190.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<line x1="780.0" y1="2560.0" x2="780.0" y2="1170.0" stroke="#d97706" stroke-width="5"/>
+<circle cx="780.0" cy="2520.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="2425.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="2330.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="2235.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="2140.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="2045.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1950.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1855.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1760.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1665.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1570.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1475.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1380.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1285.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<circle cx="780.0" cy="1190.0" r="8.0" fill="#f59e0b" fill-opacity="1" stroke="#92400e" stroke-width="1"/>
+<text x="400.0" y="1850.0" font-size="12" text-anchor="middle" fill="#92400e" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 400.0 1850.0)">trilho 14 m + 15 spots 12 W 4000 K</text>
+<text x="800.0" y="1850.0" font-size="12" text-anchor="middle" fill="#92400e" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(90 800.0 1850.0)">trilho 14 m + 15 spots 12 W 4000 K</text>
+<line x1="620.0" y1="2805.0" x2="880.0" y2="2805.0" stroke="#d97706" stroke-width="5"/>
+<circle cx="650.0" cy="2805.0" r="9.0" fill="#ef4444" fill-opacity="1" stroke="#7f1d1d" stroke-width="1"/>
+<circle cx="720.0" cy="2805.0" r="9.0" fill="#ef4444" fill-opacity="1" stroke="#7f1d1d" stroke-width="1"/>
+<circle cx="780.0" cy="2805.0" r="9.0" fill="#ef4444" fill-opacity="1" stroke="#7f1d1d" stroke-width="1"/>
+<circle cx="850.0" cy="2805.0" r="9.0" fill="#ef4444" fill-opacity="1" stroke="#7f1d1d" stroke-width="1"/>
+<text x="750.0" y="2840.0" font-size="12" text-anchor="middle" fill="#7f1d1d" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">VITRINE: trilho 3 m + 4 spots 20 W IRC≥90 + timer</text>
+<circle cx="540.0" cy="1210.0" r="9.0" fill="#ef4444" fill-opacity="1" stroke="#7f1d1d" stroke-width="1"/>
+<circle cx="580.0" cy="1210.0" r="9.0" fill="#ef4444" fill-opacity="1" stroke="#7f1d1d" stroke-width="1"/>
+<circle cx="620.0" cy="1210.0" r="9.0" fill="#ef4444" fill-opacity="1" stroke="#7f1d1d" stroke-width="1"/>
+<text x="580.0" y="1245.0" font-size="12" text-anchor="middle" fill="#7f1d1d" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">3 spots 20 W na parede focal</text>
+<circle cx="555.0" cy="890.0" r="14.0" fill="#bae6fd" fill-opacity="1" stroke="#0369a1" stroke-width="2"/>
+<circle cx="555.0" cy="775.0" r="14.0" fill="#bae6fd" fill-opacity="1" stroke="#0369a1" stroke-width="2"/>
+<circle cx="555.0" cy="660.0" r="14.0" fill="#bae6fd" fill-opacity="1" stroke="#0369a1" stroke-width="2"/>
+<circle cx="585.0" cy="1045.0" r="14.0" fill="#bae6fd" fill-opacity="1" stroke="#0369a1" stroke-width="2"/>
+<text x="560.0" y="575.0" font-size="11" text-anchor="middle" fill="#0369a1" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">provadores: plafon 18 W + perfil LED frontal, 4000 K IRC≥90</text>
+<rect x="365.0" y="995.0" width="60.0" height="10.0" fill="#e5e7eb" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<rect x="365.0" y="745.0" width="60.0" height="10.0" fill="#e5e7eb" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<rect x="720.0" y="2685.0" width="60.0" height="10.0" fill="#e5e7eb" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<rect x="770.0" y="355.0" width="60.0" height="10.0" fill="#e5e7eb" fill-opacity="1" stroke="#555" stroke-width="1" rx="0"/>
+<text x="395.0" y="870.0" font-size="11" text-anchor="middle" fill="#222" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">estoque 2× 18 W</text>
+<rect x="640.0" y="2577.0" width="110.0" height="20.0" fill="#cde" fill-opacity="1" stroke="#036" stroke-width="2" rx="0"/>
+<text x="695.0" y="2555.0" font-size="12" text-anchor="middle" fill="#036" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">AC-1 24.000 BTU h 2,60 → sopra p/ o fundo</text>
+<polygon points="670.0,2530.0 720.0,2530.0 695.0,2450.0" fill="#7fb3d5"/>
+<rect x="320.0" y="1140.0" width="110.0" height="15.0" fill="#cde" fill-opacity="1" stroke="#036" stroke-width="2" rx="0"/>
+<text x="395.0" y="1205.0" font-size="12" text-anchor="middle" fill="#036" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">AC-2 24.000 BTU h 2,60 → sopra p/ a frente</text>
+<polygon points="350.0,1239.9999999999998 400.0,1239.9999999999998 375.0,1320.0" fill="#7fb3d5"/>
+<text x="375.0" y="680.0" font-size="11" text-anchor="middle" fill="#036" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">dreno + linha até</text>
+<text x="375.0" y="705.0" font-size="11" text-anchor="middle" fill="#036" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">parede do fundo</text>
+<rect x="300.0" y="2955.0" width="600.0" height="20.0" fill="#f0c" fill-opacity="0.4" stroke="#606" stroke-width="1" rx="0"/>
+<text x="600.0" y="2995.0" font-size="13" text-anchor="middle" fill="#606" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">FACHADA: letreiro ACM 6,00 × 1,00 com letra-caixa LED + placa bandeira + 2 arandelas (timer até 22h)</text>
+<line x1="300.0" y1="3035.0" x2="900.0" y2="3035.0" stroke="#555" stroke-width="1.5"/>
+<line x1="300.0" y1="3043.0" x2="300.0" y2="3027.0" stroke="#555" stroke-width="1.5"/>
+<line x1="900.0" y1="3043.0" x2="900.0" y2="3027.0" stroke="#555" stroke-width="1.5"/>
+<text x="600.0" y="3049.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">6,00</text>
+<line x1="240.0" y1="2900.0" x2="240.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="232.0" y1="2900.0" x2="248.0" y2="2900.0" stroke="#555" stroke-width="1.5"/>
+<line x1="232.0" y1="600.0" x2="248.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<text x="224.0" y="1750.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 224.0 1750.0)">23,00</text>
+<line x1="960.0" y1="600.0" x2="960.0" y2="300.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="600.0" x2="968.0" y2="600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="300.0" x2="968.0" y2="300.0" stroke="#555" stroke-width="1.5"/>
+<text x="976.0" y="450.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 976.0 450.0)">3,00</text>
+<line x1="960.0" y1="2900.0" x2="960.0" y2="2600.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="2900.0" x2="968.0" y2="2900.0" stroke="#555" stroke-width="1.5"/>
+<line x1="952.0" y1="2600.0" x2="968.0" y2="2600.0" stroke="#555" stroke-width="1.5"/>
+<text x="976.0" y="2750.0" font-size="15" text-anchor="middle" fill="#333" font-weight="normal" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle" transform="rotate(-90 976.0 2750.0)">3,00</text>
+<text x="600.0" y="3090.0" font-size="18" text-anchor="middle" fill="#222" font-weight="bold" font-family="Arial, Helvetica, sans-serif" dominant-baseline="middle">↑ RUA / CALÇADA — entrada principal</text>
+<rect x="1000" y="260" width="580" height="900" fill="#fafafa" stroke="#999"/>
+<text x="1020" y="290" font-size="22" font-weight="bold" font-family="Arial">LEGENDA</text>
+<rect x="1020" y="330" width="40" height="24" fill="#fff3b0" stroke="#555"/>
+<text x="1075" y="348" font-size="17" font-family="Arial" fill="#222">Luminária linear LED 1,20 m 36 W 4000 K</text>
+<line x1="1020" y1="384" x2="1060" y2="384" stroke="#d97706" stroke-width="4" stroke-dasharray="10,6"/>
+<text x="1075" y="390" font-size="17" font-family="Arial" fill="#222">Trilho eletrificado</text>
+<circle cx="1040" cy="426" r="12" fill="#f59e0b" stroke="#555"/>
+<text x="1075" y="432" font-size="17" font-family="Arial" fill="#222">Spot de trilho 12 W 4000 K, facho 24–36°</text>
+<circle cx="1040" cy="468" r="12" fill="#ef4444" stroke="#555"/>
+<text x="1075" y="474" font-size="17" font-family="Arial" fill="#222">Spot 20 W de destaque, IRC ≥ 90</text>
+<circle cx="1040" cy="510" r="12" fill="#bae6fd" stroke="#555"/>
+<text x="1075" y="516" font-size="17" font-family="Arial" fill="#222">Plafon de provador 18 W, 4000 K, IRC ≥ 90</text>
+<rect x="1020" y="540" width="40" height="24" fill="#e5e7eb" stroke="#555"/>
+<text x="1075" y="558" font-size="17" font-family="Arial" fill="#222">Plafon/tubular de apoio 18 W</text>
+<rect x="1020" y="582" width="40" height="24" fill="#cde" stroke="#555"/>
+<text x="1075" y="600" font-size="17" font-family="Arial" fill="#222">Split hi-wall 24.000 BTU</text>
+<text x="1020" y="678" font-size="16" font-family="Arial" fill="#333" font-weight="bold">CIRCUITOS SUGERIDOS (eletricista confirma):</text>
+<text x="1020" y="708" font-size="16" font-family="Arial" fill="#333" font-weight="normal">C1 luz geral · C2 trilho esquerdo · C3 trilho direito</text>
+<text x="1020" y="738" font-size="16" font-family="Arial" fill="#333" font-weight="normal">C4 vitrine + fachada (timer até 22h) · C5 provadores/estoque</text>
+<text x="1020" y="768" font-size="16" font-family="Arial" fill="#333" font-weight="normal">C6 AC-1 · C7 AC-2 (220 V, disjuntor próprio)</text>
+<text x="1020" y="798" font-size="16" font-family="Arial" fill="#333" font-weight="normal"></text>
+<text x="1020" y="828" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Potência de luz interna ≈ 1,2 kW; fachada e vitrine ≈ 0,2 kW.</text>
+<text x="1020" y="858" font-size="16" font-family="Arial" fill="#333" font-weight="normal">Trilhos a 1,20 m das paredes: o spot bate a ~30°</text>
+<text x="1020" y="888" font-size="16" font-family="Arial" fill="#333" font-weight="normal">na arara, sem ofuscar a cliente.</text>
+<text x="1020" y="918" font-size="16" font-family="Arial" fill="#333" font-weight="normal"></text>
+<text x="1020" y="948" font-size="16" font-family="Arial" fill="#333" font-weight="normal">[PREMISSA] pé-direito ≥ 2,80 m e forro que</text>
+<text x="1020" y="978" font-size="16" font-family="Arial" fill="#333" font-weight="normal">aguente fixação (se for PVC, fixar na estrutura).</text>
+<rect x="1020" y="3080" width="100" height="16" fill="#000" stroke="#000"/>
+<text x="1020" y="3120" font-size="16" font-family="Arial">0</text>
+<rect x="1120" y="3080" width="100" height="16" fill="#fff" stroke="#000"/>
+<text x="1120" y="3120" font-size="16" font-family="Arial">1</text>
+<rect x="1220" y="3080" width="100" height="16" fill="#000" stroke="#000"/>
+<text x="1220" y="3120" font-size="16" font-family="Arial">2</text>
+<rect x="1320" y="3080" width="100" height="16" fill="#fff" stroke="#000"/>
+<text x="1320" y="3120" font-size="16" font-family="Arial">3</text>
+<rect x="1420" y="3080" width="100" height="16" fill="#000" stroke="#000"/>
+<text x="1420" y="3120" font-size="16" font-family="Arial">4</text>
+<text x="1520" y="3120" font-size="16" font-family="Arial">5 m</text>
+<text x="1020" y="3065" font-size="16" font-family="Arial">Escala gráfica (1:50 no papel 320 × 640 mm)</text>
+</svg>
