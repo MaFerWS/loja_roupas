@@ -7,9 +7,16 @@
 
 - Loja multimarca de **moda feminina adulta**, acessível, no Centro de Canindé (CE), local bem movimentado, perto do Santuário de São Francisco.
 - Imóvel próprio: não há aluguel. Obra civil em fase final, dentro das normas, executada pelo dono (não precisa de planejamento de obra). Faltam só o mobiliário e a ambientação: provadores, araras, mesas, iluminação de loja e fachada.
-- O dono vai tocar a loja pessoalmente, não tem experiência em varejo de moda e não fará retirada (pró-labore) no início. [CONFIRMAR se o dono estará em Canindé durante os 90 dias]
-- Período do plano: 03/11/2026 (dia 1) a 31/01/2027 (dia 90). Meta de inauguração: sábado 28/11/2026; limite: 05/12/2026 (Natal é a maior data do ano na moda).
-- Funcionamento: segunda a sexta 8h–18h, sábado 8h–14h. [CONFIRMAR]
+- O dono vai tocar a loja pessoalmente e estará em Canindé o tempo todo. Não tem experiência em varejo de moda e não fará retirada (pró-labore) no início.
+- Equipe na abertura: o dono + 1 gerente CLT + 1 vendedora CLT.
+- Período do plano: **04/01/2027 (dia 1) a 03/04/2027 (dia 90)**. Meta de inauguração: **sábado, 27/02/2027** (dia 55, depois do Carnaval de 09/02).
+  - Fase 1, montar e abrir: 04/01 a 27/02.
+  - Fase 2, primeiro mês de vendas e Dia da Mulher (08/03): 28/02 a 14/03.
+  - Fase 3, ajustar e preparar a Páscoa (28/03) e o Dia das Mães (09/05): 15/03 a 03/04.
+- Datas fortes perto do período: Dia do Romeiro (03/02, antes da abertura; serve para divulgar), Dia da Mulher (08/03), Páscoa (28/03), Dia das Mães (09/05, a 2ª maior data da moda feminina).
+- Funcionamento: segunda a sexta, das 8h às 17h; sábado, das 8h às 14h.
+- Pagamento: cartão (crédito parcelado em até 5x), débito, Pix e dinheiro. **Sem crediário próprio.**
+- Dinheiro disponível: de R$ 120 mil a R$ 150 mil.
 
 ## Planta do imóvel (medidas do desenho do dono)
 
@@ -17,7 +24,8 @@
 - Frente: porta de entrada de 2,40 m no lado ESQUERDO, junto a uma pilastra estrutural. À direita da porta há um cômodo fechado de 3,00 × 3,00 m, encostado na fachada e na parede direita (o salão fica com 3,00 m de largura nesses primeiros 3 m).
 - Fundo: banheiro "puxado" de 2,00 × 3,00 m, para fora do retângulo, no canto DIREITO, com porta abrindo para a área de vendas.
 - Não há outros cômodos: estoque, provadores e caixa ainda não existem.
-- [CONFIRMAR] pé-direito, posição das janelas, pontos elétricos e hidráulicos, tipo de piso e forro, padrão de energia (mono, bi ou trifásico).
+- Padrão de energia **trifásico**. **Piso e forro prontos.**
+- [CONFIRMAR] pé-direito, posição das janelas, pontos elétricos e hidráulicos.
 
 ## Público (estimativa do peso nas vendas)
 
@@ -30,24 +38,28 @@
 - Romeira e visitante (~5%): peça leve e branca, principalmente na festa de São Francisco (24/set–4/out) e no Dia do Romeiro (3/fev).
 - Canindé: 77.376 habitantes (IBGE 2025); PIB per capita ≈ R$ 11,8 mil.
 
-## Mix de produtos (% das peças | custo médio | preço de venda)
+## Mix de produtos (% das peças | custo médio | preço de venda) — versão de 10/12/2026, ESTIMATIVA
+
+Mudanças pedidas pelo dono: **sem moda íntima**; **plus size reforçado para 15%**; a alfaiataria virou **conjuntos de alfaiataria de entrada**, vendidos de R$ 130 a R$ 150.
 
 | Categoria | % peças | Custo médio | Preço de venda |
 |---|---|---|---|
-| Blusas e regatas | 20% | R$ 22 | R$ 49,90 |
-| Vestidos | 13% | R$ 38 | R$ 89,90 |
-| Calças e jeans | 11% | R$ 62 | R$ 139,90 |
+| Blusas e regatas | 22% | R$ 22 | R$ 49,90 |
+| Vestidos | 14% | R$ 38 | R$ 89,90 |
+| Calças e jeans | 12% | R$ 62 | R$ 139,90 |
 | Shorts e saias | 9% | R$ 30 | R$ 69,90 |
-| Conjuntos | 8% | R$ 48 | R$ 119,90 |
-| Alfaiataria e moda trabalho | 5% | R$ 55 | R$ 129,90 |
-| Plus size | 10% | R$ 42 | R$ 99,90 |
+| Conjuntos casuais | 8% | R$ 48 | R$ 119,90 |
+| Conjuntos de alfaiataria de entrada | 8% | R$ 58 | R$ 139,90 (faixa R$ 130–150) |
+| Plus size | 15% | R$ 42 | R$ 99,90 |
 | Moda modesta | 8% | R$ 45 | R$ 109,90 |
-| Moda íntima e pijamas | 9% | R$ 14 | R$ 34,90 |
-| Acessórios femininos | 7% | R$ 12 | R$ 29,90 |
+| Acessórios femininos | 4% | R$ 12 | R$ 29,90 |
 
-- Preço médio por peça R$ 83,45; 1,8 peça por venda; ticket médio R$ 150,21; markup médio 2,36×.
+- Custo médio por peça ≈ R$ 39,16; preço médio ≈ R$ 92,40; markup médio ≈ 2,36×; 1,8 peça por venda; ticket médio ≈ R$ 166.
+- Estoque inicial definido pelo dono: **~R$ 25.000 em peças ≈ 640 peças**. O Agente 4 detalha a quantidade por categoria, fornecedor, modelo e grade.
 
 ## Números do plano de negócios (estimativas)
+
+> **Atenção:** os números abaixo são do plano de referência (novembro de 2026). Eles **precisam ser recalculados pelo Agente 5** com as respostas de 10/12/2026: estoque de R$ 25 mil, gerente + vendedora CLT, sem moda íntima, abertura em 27/02/2027 e sem o Natal no período.
 
 - Investimento total: R$ 117.178 = estoque inicial R$ 42.000 + estrutura interna R$ 19.771 + equipamentos R$ 17.178 + adequação do imóvel R$ 12.500 + pré-operacional R$ 6.900 + legalização R$ 2.500 + reserva de imprevistos R$ 5.885 + capital de giro R$ 10.444. Teto do dono: R$ 150.000.
 - Custo fixo: R$ 5.222/mês (1 vendedora CLT a R$ 1.700 + encargos, energia ~R$ 855, contador R$ 450, marketing R$ 700, outros).
@@ -60,7 +72,7 @@
 ## Fornecedores já levantados
 
 - Marcas com coleção por estação (~55% do estoque): Lunender (Grupo Lunelli, SC), Rudély (SC, linha feminina, oferece exclusividade regional), Lenis Jeans, Rovitex (feminina e plus size; frete grátis acima de R$ 1.500), Bella Herança (moda modesta, mínimo de 10 peças).
-- Fábricas de Fortaleza, a ~120 km (~45%): Destak (mínimo R$ 300), Famel, Moda Colmeia, Verano, Girls Chick, Kjota Plus Size, MS Brand, Q'chick Jeans, GRAMMD, Moda Outlet, Liebe Lingerie.
+- Fábricas de Fortaleza, a ~120 km (~45%): Destak (mínimo R$ 300), Famel, Moda Colmeia, Verano, Girls Chick, Kjota Plus Size, MS Brand, Q'chick Jeans, GRAMMD, Moda Outlet. (A Liebe Lingerie saiu da lista porque a loja não vai vender moda íntima.)
 - Polos: Centro Fashion, Estação Fashion (tem app), Maraponga Mart Moda, Giga Mall (tem transportadoras), José Avelino. App Zaxapp.
 - Frete: Fortaleza 2–4% (viagem própria ~R$ 200); marcas do Sul 4–8%. Pendente: ICMS de entrada no CE para compras de fora do estado.
 

@@ -4,7 +4,7 @@
 
 | Etapa | Agente | Status | Data | Arquivos | Pendências |
 |---|---|---|---|---|---|
-| perguntas | 0 · Orquestrador | ⬜ | | `contexto/respostas-do-dono.md` | |
+| perguntas | 0 · Orquestrador | ✅ | 10/12/2026 | `contexto/respostas-do-dono.md` | pé-direito, janelas e pontos elétricos/hidráulicos |
 | cronograma | 0 · Orquestrador | ⬜ | | `entregas/00-orquestrador/` | |
 | rodada-1 | 1 · Legalização | ⬜ | | `entregas/01-legalizacao/` | |
 | rodada-1 | 2 · Design | ⬜ | | `entregas/02-design/` | |
