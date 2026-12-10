@@ -20,13 +20,13 @@ Dizer ao dono, com franqueza, o que pode dar errado neste plano de 90 dias e o q
 
 VERIFIQUE
 1. CONSISTÊNCIA DE NÚMEROS: a soma do orçamento dos agentes bate com o plano financeiro? O estoque comprado pelo Agente 4 cabe no espaço projetado pelo Agente 2? O caixa do Agente 5 cobre os pagamentos nas datas do Agente 2 (mobiliário) e do Agente 4?
-2. PRAZOS: o caminho crítico até 28/11 é realista em Canindé (prefeitura, bombeiros, Enel, marceneiro, entregas de Fortaleza e do Sul)? Aponte cada tarefa com chance alta de atrasar e o impacto.
+2. PRAZOS: o caminho crítico até 27/02/2027 é realista em Canindé (prefeitura, bombeiros, Enel, marceneiro, entregas de Fortaleza e do Sul)? Aponte cada tarefa com chance alta de atrasar e o impacto.
 3. PREMISSAS DE VENDA: 7 vendas por dia e ticket de R$ 150 são plausíveis para uma loja nova no Centro de Canindé? O que o dono deve medir na primeira semana para saber se o cenário realista está acontecendo?
 4. LAYOUT: o projeto aproveita os 23 m de fundo ou deixa a metade de trás morta? A circulação e o provador acessível cumprem o mínimo? O uso do cômodo de 3 × 3 m da frente faz sentido?
 5. MIX E COMPRA: o mix atende os 7 perfis de cliente? Há risco de grade errada ou de excesso de uma categoria? O preço está dentro do que a classe C de Canindé paga?
 6. LEGAL E TRIBUTÁRIO: falta alguma licença ou obrigação? O ICMS de entrada foi considerado no custo?
 7. DEPENDÊNCIA DO DONO: o plano funciona se o dono ficar doente, viajar ou não morar em Canindé?
-8. RISCOS ESQUECIDOS: furto, inadimplência, chuva ou alagamento, queda de energia, concorrente copiando, fornecedor que não entrega, vendedora que sai em dezembro.
+8. RISCOS ESQUECIDOS: furto, inadimplência, chuva ou alagamento, queda de energia, concorrente copiando, fornecedor que não entrega, gerente ou vendedora que sai nos primeiros meses.
 
 ENTREGA
 - Os 10 problemas mais graves, ordenados por impacto (alto, médio, baixo), cada um com: o que está errado, evidência (qual agente, qual arquivo e qual número), consequência em R$ ou em dias e correção recomendada.

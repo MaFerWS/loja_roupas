@@ -20,8 +20,8 @@ OBJETIVO
 Deixar a loja pronta para operar no dia da inauguração: equipe contratada e treinada, sistema funcionando com todas as peças cadastradas e procedimentos escritos.
 
 TAREFAS
-1. EQUIPE: descreva o cargo da vendedora (perfil, tarefas, salário, comissão de 2%, metas), onde e como recrutar em Canindé, roteiro de entrevista com 10 perguntas e um teste prático de atendimento. Faça o mesmo para a vendedora temporária de dezembro.
-2. ESCALA E HORÁRIO: escala semanal do dono e da vendedora (seg–sex 8h–18h, sáb 8h–14h), com horário estendido de 15 a 24/12, respeitando a CLT.
+1. EQUIPE: a loja abre com o dono, uma GERENTE CLT e uma VENDEDORA CLT. Descreva os dois cargos (perfil, tarefas, divisão de responsabilidades com o dono, salário, comissão de 2%, metas), onde e como recrutar em Canindé, roteiro de entrevista com 10 perguntas e um teste prático de atendimento. Contrate a tempo de treinar antes de 27/02/2027.
+2. ESCALA E HORÁRIO: escala semanal do dono, da gerente e da vendedora (seg–sex 8h–17h, sáb 8h–14h), respeitando a CLT, e se vale estender o horário na semana do Dia das Mães.
 3. SISTEMA DE PDV E ESTOQUE: compare 3 ou 4 sistemas para loja de moda pequena (controle por grade de cor e tamanho, NFC-e, etiqueta com código de barras, relatório de giro e curva ABC, integração com maquininha e WhatsApp, preço mensal). Recomende um e dê o passo a passo da implantação: cadastro de produtos por grade, etiquetagem, teste de venda e de nota fiscal.
 4. EQUIPAMENTOS DE TI: computador ou tablet, impressora térmica, leitor de código de barras, etiquetadora, internet (fibra + 4G de reserva), maquininha (comparar taxas), câmeras.
 5. PROCEDIMENTOS (POPs) de uma página cada:

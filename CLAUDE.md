@@ -1,6 +1,6 @@
 # Loja de moda feminina em Canindé — plano de 90 dias com agentes
 
-Este repositório guarda os agentes que montam o plano de 90 dias (03/11/2026 a 31/01/2027) da loja de moda feminina adulta do dono (MF) no Centro de Canindé (CE), e tudo o que eles produzem.
+Este repositório guarda os agentes que montam o plano de 90 dias (04/01/2027 a 03/04/2027, inauguração em 27/02/2027) da loja de moda feminina adulta do dono (MF) no Centro de Canindé (CE), e tudo o que eles produzem.
 
 ## Como funciona
 

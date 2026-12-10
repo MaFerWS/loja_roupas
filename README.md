@@ -1,6 +1,6 @@
 # Loja de moda feminina — Canindé (CE)
 
-Plano de 90 dias (**03/11/2026 a 31/01/2027**) para montar e fazer funcionar uma loja multimarca de moda feminina adulta no Centro de Canindé. A meta de inauguração é **28/11/2026**, com limite em 05/12/2026.
+Plano de 90 dias (**04/01/2027 a 03/04/2027**) para montar e fazer funcionar uma loja multimarca de moda feminina adulta no Centro de Canindé. A meta de inauguração é **sábado, 27/02/2027**.
 
 O plano é feito por **8 agentes de IA**: um orquestrador, seis especialistas e um revisor independente. Eles rodam no **Claude Code** e trabalham só com os arquivos deste repositório: leem o contexto, gravam suas entregas e passam informação uns aos outros por meio de resumos.
 

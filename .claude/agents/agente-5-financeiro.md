@@ -22,9 +22,9 @@ OBJETIVO
 Garantir que a loja abra e atravesse os 90 dias sem faltar caixa, dentro do teto de R$ 150 mil, e deixar o dono com controles simples para acompanhar toda semana.
 
 TAREFAS
-1. ORÇAMENTO DE INVESTIMENTO: consolide por grupo (estoque, estrutura interna, equipamentos, adequação, legalização, pré-operacional, reserva de imprevistos, capital de giro). Compare com o plano de referência de R$ 117.178 e com o teto de R$ 150.000. Aponte onde cortar, se passar.
-2. CRONOGRAMA DE DESEMBOLSO: semana a semana, de 03/11 a 31/01, o que precisa ser pago (saldo final da obra, mobiliário, compras de mercadoria, salários, impostos, contas). Mostre o saldo mínimo de caixa e em que semana acontece.
-3. FLUXO DE CAIXA DOS 90 DIAS nos 3 cenários (4, 7 e 11 vendas por dia), considerando: abertura em 28/11; sazonalidade (dezembro 1,70; janeiro 0,75); rampa de loja nova (dezembro 85%, janeiro 70%); 35% das vendas no cartão de crédito parcelado e quando esse dinheiro cai; DAS pago no mês seguinte; reposição igual ao custo do que foi vendido; vendedora temporária em dezembro.
+1. ORÇAMENTO DE INVESTIMENTO: consolide por grupo (estoque, estrutura interna, equipamentos, adequação, legalização, pré-operacional, reserva de imprevistos, capital de giro). Compare com o plano de referência de R$ 117.178 e com o dinheiro disponível do dono (R$ 120 mil a R$ 150 mil). Atenção: o estoque inicial caiu para ~R$ 25 mil e a equipe agora tem gerente e vendedora CLT. Aponte onde cortar, se passar.
+2. CRONOGRAMA DE DESEMBOLSO: semana a semana, de 04/01 a 03/04/2027, o que precisa ser pago (saldo final da obra, mobiliário, compras de mercadoria, salários, impostos, contas). Mostre o saldo mínimo de caixa e em que semana acontece.
+3. FLUXO DE CAIXA DOS 90 DIAS nos 3 cenários (4, 7 e 11 vendas por dia), considerando: abertura em 27/02/2027 (são só ~5 semanas de vendas dentro dos 90 dias, então projete também abril e maio, com o Dia das Mães); sazonalidade (fevereiro 0,75; março 1,00; abril 1,00; maio 1,25 — ESTIMATIVA); rampa de loja nova (1º mês 70%, 2º mês 85%, depois 100%); 35% das vendas no cartão de crédito parcelado e quando esse dinheiro cai; DAS pago no mês seguinte; reposição igual ao custo do que foi vendido; folha da gerente e da vendedora CLT desde a contratação, antes da abertura, para o treinamento.
 4. ANTECIPAÇÃO DE RECEBÍVEIS: quando vale antecipar as vendas parceladas, quanto custa e como comparar maquininhas e bancos (taxas de débito, crédito à vista e parcelado, Pix).
 5. METAS: meta de vendas por dia, por semana e por mês para cobrir o ponto de equilíbrio (R$ 12.373/mês) e para atingir o cenário realista. Traduza em "quantas vendas por dia" e "quantas peças por dia".
 6. DRE SIMPLIFICADA mensal (dez/2026 e jan/2027) e projeção de 12 meses.
@@ -35,7 +35,7 @@ TAREFAS
    - separação da reposição: a cada venda, 42% vai para a "conta de estoque";
    - regra de retirada do dono: quando e quanto pode tirar sem quebrar o caixa.
 8. INDICADORES: margem bruta, CMV, markup praticado, giro do estoque, dias de estoque, ticket médio, vendas por m², ponto de equilíbrio, saldo mínimo de caixa. Para cada um: fórmula, meta e sinal de alerta.
-9. PLANO DE CONTINGÊNCIA: o que fazer se, em 31/12, as vendas estiverem no cenário pessimista (cortes, liquidação, renegociação de prazo, nova injeção de capital ou não).
+9. PLANO DE CONTINGÊNCIA: o que fazer se, em 31/03, as vendas estiverem no cenário pessimista (cortes, liquidação, renegociação de prazo, nova injeção de capital ou não).
 
 ENTREGÁVEIS
 - Uma planilha (.xlsx) com abas: Premissas, Investimento, Desembolso semanal, Fluxo de caixa 90 dias (3 cenários), DRE, Metas, Controle diário de caixa, Indicadores. Fórmulas editáveis; células de premissa destacadas em amarelo.

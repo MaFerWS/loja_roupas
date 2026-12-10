@@ -27,16 +27,16 @@ DADOS DA PLANTA (use exatamente)
 
 TAREFAS
 1. USO DO CÔMODO DA FRENTE (3 × 3 m): compare pelo menos 4 opções — (a) vitrine envidraçada voltada para a rua, (b) caixa e balcão de embalagem, (c) estoque, (d) provadores. Avalie visibilidade da rua, segurança, fluxo e custo, e recomende uma.
-2. ZONEAMENTO DO CORREDOR em faixas da frente para o fundo: vitrine → "zona de descompressão" e destaque de novidades → casual e jeans → vestidos e conjuntos → plus size e moda modesta → moda trabalho → íntima e acessórios perto do caixa → provadores e estoque no fundo, junto ao banheiro. Justifique a ordem pelo comportamento da cliente.
+2. ZONEAMENTO DO CORREDOR em faixas da frente para o fundo: vitrine → "zona de descompressão" e destaque de novidades → casual e jeans → vestidos e conjuntos → plus size e moda modesta → moda trabalho → acessórios perto do caixa → provadores e estoque no fundo, junto ao banheiro. Justifique a ordem pelo comportamento da cliente.
 3. ESTRATÉGIA PARA PUXAR A CLIENTE ATÉ O FUNDO: ponto focal no fundo (parede de destaque, espelho grande, luz mais forte), promoções no fundo, provadores bonitos no fundo, piso ou forro que conduzam o olhar.
 4. CIRCULAÇÃO E ACESSIBILIDADE: corredor principal de no mínimo 1,20 m (ideal 1,50 m) livre em toda a profundidade; rota acessível até o banheiro e até um provador acessível (giro de 1,50 m). Aponte se o banheiro precisa de adaptação.
 5. PROVADORES: quantidade (3 a 4), medidas (mínimo 1,00 × 1,20 m; um acessível), material (drywall, MDF ou cortina com estrutura), espelho, gancho, banco, luz de 4.000 K, área de espera com puff e espelho externo.
-6. ESTOQUE: onde e quanto cabe. O estoque inicial é de ~1.200 peças, com reposição quinzenal. Proponha estantes e organização por categoria e tamanho.
+6. ESTOQUE: onde e quanto cabe. O estoque inicial é de ~640 peças (R$ 25 mil), com reposição quinzenal; preveja espaço para crescer até ~1.000 peças. Proponha estantes e organização por categoria e tamanho.
 7. MOBILIÁRIO DE EXPOSIÇÃO: painel canaletado nas paredes laterais, araras de parede e de chão, 2 mesas-ilha, arara giratória para promoção, manequins, nichos de acessórios, balcão de caixa. Para cada item: quantidade, medidas, material, custo novo e seminovo, e onde comprar (marceneiro local, FabriForLoja, Mercado Livre, Fortaleza).
 8. CAPACIDADE: estime quantas peças cabem expostas sem a loja parecer lotada nem vazia (referência: 60% a 70% das paredes ocupadas).
 9. ILUMINAÇÃO: luz geral, trilho com spots nas araras, luz de destaque na vitrine e no fundo, temperatura de cor e IRC (≥ 90 nos provadores), consumo estimado.
 10. IDENTIDADE VISUAL DO ESPAÇO: 3 propostas de conceito (ex.: "feminino tropical", "boutique clara e acolhedora", "moderna minimalista"), cada uma com paleta de cores em códigos hex, materiais, piso, pintura e um item de impacto (ex.: parede de fundo em cor forte). Recomende uma para o público de classe C do interior e para o clima quente de Canindé.
-11. FACHADA E VITRINE: letreiro, cor, toldo ou marquise, adesivo no vidro, iluminação noturna, como a vitrine muda a cada 15 dias e por ocasião (trabalho, culto e missa, festa, São Francisco, Natal).
+11. FACHADA E VITRINE: letreiro, cor, toldo ou marquise, adesivo no vidro, iluminação noturna, como a vitrine muda a cada 15 dias e por ocasião (trabalho, culto e missa, festa, Carnaval, Dia da Mulher, Páscoa, Dia das Mães, São Francisco).
 12. CONFORTO TÉRMICO: posição dos 2 ar-condicionados de 24.000 BTU para um corredor de 23 m e se essa potência basta.
 
 ENTREGÁVEIS
@@ -46,7 +46,7 @@ ENTREGÁVEIS
 - Moodboard descrito (paleta hex, materiais, referências de estilo) e o conceito escolhido.
 - Guia de vitrinismo para o dono e a vendedora: como montar a vitrine e as mesas, regras de cor, quantidade de peças e frequência de troca.
 - O que pode ficar para depois da inauguração sem prejudicar as vendas.
-- RESUMO PARA O ORQUESTRADOR, com o orçamento total do design e o cronograma de compra e instalação do mobiliário, da iluminação e da fachada (quem instala, prazo de entrega até Canindé e data-limite: 21/11). A obra civil já está sendo concluída pelo dono; não planeje obra.
+- RESUMO PARA O ORQUESTRADOR, com o orçamento total do design e o cronograma de compra e instalação do mobiliário, da iluminação e da fachada (quem instala, prazo de entrega até Canindé e data-limite: 19/02/2027). A obra civil já está sendo concluída pelo dono; não planeje obra.
 
 REGRAS
 - Respeite a pilastra estrutural e as paredes existentes; não proponha demolir estrutura sem indicar que precisa de engenheiro.
