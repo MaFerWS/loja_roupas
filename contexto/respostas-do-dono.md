@@ -19,6 +19,10 @@
 | 11 | Equipe depois do teste do Agente 5 (a gerente leva o equilíbrio a 5,8 vendas/dia) | **Manter gerente CLT + vendedora CLT desde o início.** | 10/12/2026 |
 | 12 | Contador começar a abertura em dezembro? | **Sim. O contador pede a consulta de viabilidade na prefeitura ainda em dezembro (meta 18/12/2026).** | 10/12/2026 |
 | 13 | Mobiliário: versão recomendada (R$ 36,6 mil) ou com seminovos? | **Tudo novo, comprando pela internet onde tiver o melhor preço com qualidade média.** Nada de seminovo. O Agente 2 deve refazer a lista com preços pesquisados em lojas on-line. | 10/12/2026 |
+| 14 | Mobiliário (depois da lista on-line de R$ 42,2 mil) | **Fazer o mobiliário com um negócio de venda de madeira (marcenaria), com custo total de R$ 20 mil.** Esse valor substitui as listas do Agente 2 para a estrutura interna. | 10/12/2026 |
+| 15 | Marketing | **O plano é do Agente 6. O dono vai pagar uma profissional para organizar o feed: R$ 5.000.** Premissa prudente: os R$ 5.000 somam-se às verbas do plano do Agente 6, até o dono dizer o contrário. | 10/12/2026 |
+| 16 | Nome da loja | **Alma Feminina Boutique — estilo elegante e moderno.** | 10/12/2026 |
+| 17 | Gerente começa quando? | **01/02/2027.** O dono faz sozinho a 1ª viagem de compras a Fortaleza (28/01). | 10/12/2026 |
 
 ## Outras informações do dono
 
