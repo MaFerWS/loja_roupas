@@ -1,6 +1,9 @@
 # Agente 6 · Marketing: textos prontos
 
-> Versão 1, de 10/12/2026. Troque `[NOME]` pelo nome escolhido, `@[perfil]` pelo @ do Instagram, `[ENDEREÇO]` pelo endereço e `[X]%` pelo desconto do Pix definido pelo Agente 5. Os exemplos usam **"Graça"** só para mostrar como fica.
+> **Versão 2, de 11/12/2026.** Mudou: o nome escolhido pelo dono, **Alma Feminina Boutique**, entrou em todos os textos (respostas do dono, linha 16), e as legendas foram ajustadas ao estilo **elegante e moderno** (no máximo 1 exclamação, sem caixa-alta gritando; `nomes-e-identidade.md`, seção 3.3).
+> Ainda falta trocar: `[ENDEREÇO]` (endereço), `[X]%` (desconto do Pix, Agente 5), `[número]` (WhatsApp da loja) e `[nome do dono]`. O @ **`@almafemininaboutique`** é [PREMISSA] até o dono reservar; se for outro, troque aqui.
+> `[nome]` em minúsculas é o **nome da cliente** (ou do parceiro): a gerente preenche na hora.
+> Forma do nome: **"Alma Feminina Boutique"** em textos formais e impressos; **"a Alma Feminina"** na conversa.
 > Os textos **não têm emojis**, para funcionarem em qualquer lugar (impressos, carro de som). No Instagram e no WhatsApp, a gerente pode acrescentar 1 ou 2.
 > Nada aqui promete o que a loja não tem: tamanhos (P ao GG; plus size G1 a G3, G4 em alguns modelos), pagamento (crédito em até 5x sem juros, débito, Pix e dinheiro; **sem crediário**) e trocas (política do Agente 1).
 
@@ -10,20 +13,20 @@
 
 **Antes da inauguração (07/01 a 26/02):**
 ```
-Loja nova de moda feminina no Centro de Canindé
+Boutique de moda feminina, nova no Centro de Canindé
 Inauguração: sábado, 27/02, às 8h
 Entre na Lista VIP e ganhe um mimo
 ```
 
 **Depois da inauguração:**
 ```
-Moda feminina no Centro de Canindé
+Boutique de moda feminina no Centro de Canindé
 Do P ao plus size | a partir de R$ 49,90
 Crédito em até 5x sem juros | Pix
 Seg-sex 8h-17h | Sáb 8h-14h
 ```
 
-**Nome do perfil** (campo de busca): `[NOME] Moda Feminina Canindé` · **Link:** WhatsApp com "Vim pelo Instagram" (`medicao.md`).
+**Nome do perfil** (campo de busca): `Alma Feminina Boutique Canindé` · **Link:** WhatsApp com "Vim pelo Instagram" (`medicao.md`).
 
 ---
 
@@ -31,14 +34,14 @@ Seg-sex 8h-17h | Sáb 8h-14h
 
 ### 2.1 Descrição do perfil
 ```
-[NOME] Moda Feminina: loja de moda feminina no Centro de Canindé, pertinho do
+Alma Feminina Boutique: loja de moda feminina no Centro de Canindé, pertinho do
 Santuário. Do P ao plus size. Crédito em até 5x sem juros, débito, Pix e dinheiro.
 Seg a sex, 8h às 17h; sáb, 8h às 14h.
 ```
 
 ### 2.2 Mensagem de saudação: ANTES da inauguração (07/01 a 26/02)
 ```
-Oi! Que bom ter você aqui. A [NOME] é a loja nova de moda feminina do Centro de
+Oi! Que bom ter você aqui. A Alma Feminina Boutique é a loja nova de moda feminina do Centro de
 Canindé, e a inauguração é no sábado, 27/02, às 8h.
 
 Quer entrar na nossa Lista VIP? Responda SIM e você recebe as novidades em primeira
@@ -50,7 +53,7 @@ Salve nosso número para ver os nossos Status!
 
 ### 2.3 Mensagem de saudação: DEPOIS da inauguração
 ```
-Oi! Que bom ter você aqui na [NOME] Moda Feminina, no Centro de Canindé.
+Oi! Que bom ter você aqui na Alma Feminina Boutique, no Centro de Canindé.
 Me conta: que peça ou tamanho você procura? Já te mostro o que temos.
 
 Quer receber as nossas novidades por aqui? Responda SIM. Se um dia não quiser mais,
@@ -81,7 +84,7 @@ Obrigada pela paciência!
 
 ## 3. Descrição do Perfil da Empresa no Google (até 750 caracteres)
 ```
-A [NOME] Moda Feminina é uma loja de moda feminina adulta no Centro de Canindé,
+A Alma Feminina Boutique é uma loja de moda feminina adulta no Centro de Canindé,
 pertinho do Santuário de São Francisco. Temos blusas, vestidos, jeans, saias,
 conjuntos casuais, conjuntos de alfaiataria para o trabalho, moda modesta (saias
 longas e vestidos com manga), plus size do G1 ao G3 e acessórios. Peças a partir de
@@ -117,19 +120,19 @@ Moda feminina do P ao plus size
 ```
 Querida [nome],
 
-Depois de muito trabalho, a [NOME] vai abrir as portas no Centro de Canindé.
+Depois de muito trabalho, a Alma Feminina Boutique vai abrir as portas no Centro de Canindé.
 Queremos muito que você esteja com a gente no café de boas-vindas,
 no sábado, 27 de fevereiro, às 7h30, antes de a loja abrir para todos.
 
 Com carinho,
 [nome do dono] e equipe
-[ENDEREÇO] · WhatsApp [número] · @[perfil]
+[ENDEREÇO] · WhatsApp [número] · @almafemininaboutique
 ```
 
 ### 4.3 Mensagem de WhatsApp (convidadas e Lista VIP, 22/02)
 ```
 Oi, [nome]! Chegou o dia de te convidar oficialmente:
-a [NOME] inaugura no SÁBADO, 27/02, às 8h, na [ENDEREÇO], Centro.
+a Alma Feminina Boutique inaugura no SÁBADO, 27/02, às 8h, na [ENDEREÇO], Centro.
 
 Vai ter café de boas-vindas, cantinho da foto e mimo garantido para quem comprar.
 Como você está na nossa Lista VIP, mostre esta mensagem no caixa: o seu cartão
@@ -142,7 +145,7 @@ Te esperamos!
 ```
 Agora é oficial: você está convidada!
 
-A [NOME] abre as portas no sábado, 27 de fevereiro, às 8h, aqui no Centro de Canindé.
+A Alma Feminina Boutique abre as portas no sábado, 27 de fevereiro, às 8h, aqui no Centro de Canindé.
 Teremos café de boas-vindas, o nosso cantinho da foto e um mimo garantido para quem
 comprar (150 unidades, de 27/02 a 06/03, enquanto durarem).
 
@@ -167,17 +170,17 @@ Siga o perfil e acompanhe tudo, do piso vazio até a inauguração.
 Que peça não pode faltar numa loja assim? Conta aqui nos comentários.
 ```
 
-**2. O nome (Post 7, 18/01; exemplo com "Graça")**
+**2. O nome (Post 7, 18/01)**
 ```
-Por que GRAÇA?
+Por que Alma Feminina?
 
-Porque aqui no Ceará a gente pergunta "qual é a sua graça?" para saber o nome
-de alguém.
-Porque graça é charme, é aquele jeito de se arrumar que é só seu.
-E porque Canindé é a terra de quem vem agradecer uma graça alcançada.
+Porque roupa bonita é a que combina com quem você é por dentro.
+Porque a mulher de Canindé tem alma forte: trabalha cedo, cuida da casa,
+caminha com fé e ainda encontra tempo para se arrumar.
+E porque queremos uma loja feita com calma e com carinho, do provador ao embrulho.
 
-A Graça nasceu para ser a loja de moda feminina do Centro, com a cara da mulher
-daqui. Inauguração: sábado, 27/02.
+Alma Feminina Boutique: moda com alma, no Centro de Canindé.
+Do P ao plus size, com preço que cabe no bolso. Inauguração: sábado, 27/02.
 ```
 
 **3. O antes (Reel 2, 08/01)**
@@ -191,7 +194,7 @@ surpresa na inauguração. Ativa o sininho!
 
 **4. Chegaram as primeiras peças (Reel 12, 29/01)**
 ```
-CHEGARAM! As primeiras peças da [NOME] acabaram de descer do carro.
+Chegaram. As primeiras peças da Alma Feminina acabaram de descer do carro.
 
 Blusas, vestidos, jeans e conjuntos escolhidos um por um em Fortaleza, pensando
 em você. Ainda não dá para comprar: elas estão esperando a inauguração, no dia 27/02.
@@ -243,10 +246,10 @@ Inauguração: sábado, 27/02, às 8h.
 
 **9. É amanhã (Post 30, 26/02)**
 ```
-É AMANHÃ!
+É amanhã.
 
-Sábado, 27/02, às 8h, a [NOME] abre as portas no Centro de Canindé.
-Hoje às 17h, a vitrine vai ser revelada ao vivo aqui no perfil. Não perde!
+Sábado, 27/02, às 8h, a Alma Feminina Boutique abre as portas no Centro de Canindé.
+Hoje às 17h, a vitrine vai ser revelada ao vivo aqui no perfil. Não perca!
 
 Quem estiver na Lista VIP: mostre a mensagem no caixa e comece o cartão
 fidelidade com 3 carimbos.
@@ -285,15 +288,16 @@ você quiser. Ninguém erra o presente, e ainda tem embalagem grátis.
 ---
 
 ## 6. Vinheta do carro de som (30 segundos)
+(Na rua vale mais animação: aqui a regra de 1 exclamação não se aplica.)
 ```
 Atenção, Canindé! Atenção, mulherada!
 Neste sábado, dia 27 de fevereiro, às 8 horas da manhã,
-inaugura a [NOME], a nova loja de moda feminina do Centro,
+inaugura a Alma Feminina Boutique, a nova loja de moda feminina do Centro,
 na [ENDEREÇO], pertinho do Santuário!
 Blusas, vestidos, jeans, conjuntos, moda modesta e plus size.
 Café de boas-vindas, mimo garantido para quem comprar
 e cartão de crédito em até 5 vezes sem juros!
-[NOME]: sábado, 27, às 8 da manhã. Esperamos você!
+Alma Feminina Boutique: sábado, 27, às 8 da manhã. Esperamos você!
 ```
 
 ---
@@ -309,7 +313,7 @@ e carimbos de bônus no cartão fidelidade.
 
 **Pós-venda D+3**
 ```
-Oi, [nome]! Aqui é a [gerente], da [NOME]. E aí, já usou o [peça]? Ficou linda?
+Oi, [nome]! Aqui é a [gerente], da Alma Feminina. E aí, já usou o [peça]? Ficou linda?
 Se puder, deixa a sua opinião no Google, ajuda muito a gente: [link].
 E se quiser mandar uma foto usando, a gente adora (só postamos com a sua autorização).
 ```
@@ -350,7 +354,7 @@ onde houver trevas, que eu leve a luz.
 **Verso:**
 ```
 Bem-vindo a Canindé!
-[NOME] Moda Feminina
+Alma Feminina Boutique
 Inauguração: sábado, 27/02, às 8h
 [ENDEREÇO] · Centro
 [QR CODE] Entre na nossa Lista VIP
@@ -361,7 +365,7 @@ Inauguração: sábado, 27/02, às 8h
 
 ## 9. Proposta de parceria (imprimir em A4 e enviar também em PDF pelo WhatsApp)
 ```
-PROPOSTA DE PARCERIA · [NOME] MODA FEMININA
+PROPOSTA DE PARCERIA · ALMA FEMININA BOUTIQUE
 
 Para: [nome do salão / academia / hotel]
 Responsável: [nome]
@@ -369,7 +373,7 @@ Data: [data]
 
 Olá, [nome]!
 
-Somos a [NOME], a nova loja de moda feminina do Centro de Canindé
+Somos a Alma Feminina Boutique, a nova loja de moda feminina do Centro de Canindé
 ([ENDEREÇO]), com inauguração no sábado, 27/02/2027. Atendemos mulheres de
 todas as idades, do P ao plus size, com crédito em até 5x sem juros.
 
@@ -377,7 +381,7 @@ Queremos indicar o seu negócio às nossas clientes, e que o seu negócio indiqu
 a gente às suas. A proposta é simples e sem custo para você:
 
 O QUE VOCÊ GANHA
-1. Divulgação grátis: 1 story por mês no nosso Instagram (@[perfil]), marcando
+1. Divulgação grátis: 1 story por mês no nosso Instagram (@almafemininaboutique), marcando
    o seu perfil, e o seu cartão no nosso balcão.
 2. A cada 5 clientes suas que vierem com o seu código e comprarem, você ganha
    um VALE-PRESENTE DE R$ 50 para usar na loja (até 2 vales por mês).
@@ -395,8 +399,8 @@ A parceria vale por 3 meses (até [data]) e pode ser encerrada por qualquer
 lado, a qualquer momento, com uma mensagem. Depois, conversamos para renovar.
 
 Vamos juntas?
-[nome do dono] · [NOME] Moda Feminina
-WhatsApp: [número] · @[perfil]
+[nome do dono] · Alma Feminina Boutique
+WhatsApp: [número] · @almafemininaboutique
 
 De acordo: ______________________________  Data: ___/___/_____
 ```
@@ -409,7 +413,7 @@ De acordo: ______________________________  Data: ___/___/_____
 AUTORIZAÇÃO DE USO DE IMAGEM E VOZ
 
 Eu, ____________________________________, CPF ___.___.___-__,
-autorizo a [RAZÃO SOCIAL], nome fantasia [NOME], CNPJ __________________,
+autorizo a [RAZÃO SOCIAL], nome fantasia Alma Feminina Boutique, CNPJ __________________,
 a usar, DE FORMA GRATUITA, a minha imagem e a minha voz registradas em fotos e
 vídeos feitos em ___/___/_____, na loja ou em ações da loja, para divulgação no
 Instagram, Facebook, WhatsApp, Google e em material impresso da loja.

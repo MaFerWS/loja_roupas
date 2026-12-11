@@ -1,10 +1,11 @@
 # Agente 6 · Marketing: inauguração (sábado, 27/02/2027)
 
-> Versão 1, de 10/12/2026. Horário da loja no sábado: **8h às 14h** (respostas do dono). A inauguração cabe nesse horário, com a equipe chegando às 7h.
+> **Versão 2, de 11/12/2026.** Mudou: o nome da loja, **Alma Feminina Boutique** (respostas do dono, linha 16), e a ligação com a profissional do feed (linha 15; `briefing-profissional-feed.md`). Valores e roteiro iguais.
+> Horário da loja no sábado: **8h às 14h** (respostas do dono). A inauguração cabe nesse horário, com a equipe chegando às 7h.
 > **Verba: R$ 3.000** (inauguração e pré-lançamento). Orçamento item por item na seção 6.
 
 ## 1. A ideia do dia em uma frase
-**"Uma manhã de boas-vindas no Centro: café, cantinho da foto, mimo garantido e a loja inteira nova para provar."**
+**"Uma manhã de boas-vindas na Alma Feminina Boutique, no Centro: café, cantinho da foto, mimo garantido e a loja inteira nova para provar."**
 Sem desconto na coleção: o Agente 4 proíbe promoção antes de 60 dias, e desconto na abertura ensina a cliente a esperar desconto. A vantagem do dia vem do **mimo**, dos **carimbos extras** no cartão fidelidade e do **desconto normal do Pix** (o mesmo de todos os dias).
 
 ## 2. Sorteio: por que NÃO vamos fazer
@@ -16,7 +17,7 @@ Sem desconto na coleção: o Agente 4 proíbe promoção antes de 60 dias, e des
 
 | Benefício | Quem ganha | Período | Custo |
 |---|---|---|---|
-| **Mimo garantido**: sachê perfumado de gaveta com a tag da loja (ou xuxinha de cetim malva) | **Toda cliente que comprar** + **quem mostrar a mensagem da Lista VIP no celular** (mesmo sem comprar) | 27/02 a 06/03, **150 unidades, enquanto durarem** | R$ 375 (ESTIMATIVA: R$ 2,50 cada, comprados nos polos de Fortaleza na Viagem 1, 28/01) |
+| **Mimo garantido**: sachê perfumado de gaveta com a tag "Alma Feminina · moda com alma" (ou xuxinha de cetim malva) | **Toda cliente que comprar** + **quem mostrar a mensagem da Lista VIP no celular** (mesmo sem comprar) | 27/02 a 06/03, **150 unidades, enquanto durarem** | R$ 375 (ESTIMATIVA: R$ 2,50 cada, comprados nos polos de Fortaleza na Viagem 1, 28/01) |
 | **Cartão fidelidade com carimbos extras** | Toda compra na semana de inauguração começa com **2 carimbos de bônus**; quem é da **Lista VIP** começa com **3** | 27/02 a 06/03 | R$ 0 agora (vira desconto futuro; ver `fidelizacao-e-parcerias.md`) |
 | **Café de boas-vindas** | Todo mundo que entrar | 27/02, das 7h30 às 12h | R$ 350 |
 | **Cantinho da foto** (parede malva com arco e espelho, do Agente 2) | Todo mundo | sempre | R$ 0 (já está no projeto) |
@@ -31,7 +32,7 @@ O que **não** dizer: "tudo com desconto", "liquidação", "sorteio", "ganhe rou
 |---|---|---|
 | até 12h | Checagem final (lista da seção 7). Sacolas montadas: papel de seda + cartão de agradecimento + cartão fidelidade. | Gerente + vendedora |
 | 16h–18h | **Carro de som**, turno 2, no Centro (vinheta em `textos-prontos.md`). | Contratado |
-| 17h | **Retirada da cobertura da vitrine, ao vivo no Instagram** (15 min). Primeira vitrine acesa (Agente 2). | Gerente filma, dono fala |
+| 17h | **Retirada da cobertura da vitrine, ao vivo no @almafemininaboutique** (15 min). Primeira vitrine acesa (Agente 2). | Gerente filma (com apoio da profissional do feed), dono fala |
 | 17h30 | Fotos da fachada acesa (Google e Instagram). Mensagem à Lista VIP: "É amanhã!". | Gerente |
 | 18h | Equipe dispensada. Dono confere caixa, troco, maquininha e NFC-e. **[DEPENDE DE: Agente 7]** | Dono |
 
@@ -39,10 +40,10 @@ O que **não** dizer: "tudo com desconto", "liquidação", "sorteio", "ganhe rou
 | Hora | O quê | Detalhe | Quem |
 |---|---|---|---|
 | 6h30 | **Arco de balões** na fachada (malva, nude, dourado, ~4 m) | Montar cedo, antes do sol. **Plano de chuva** (fevereiro é quadra chuvosa no Ceará): o arco vai para dentro, emoldurando a porta pelo lado de dentro. | Decoradora |
-| 7h00 | Equipe chega. **Reunião de 15 min**: metas do dia, quem atende, quem fica no caixa, quem filma, regras do mimo, como perguntar "como você conheceu a loja?" | Postos: **dono** recebe na porta e cuida das convidadas; **gerente** no caixa; **vendedora** + **gerente nos picos** no salão; **fotógrafa** filma. | Dono |
+| 7h00 | Equipe chega. **Reunião de 15 min**: metas do dia, quem atende, quem fica no caixa, quem filma, regras do mimo, como perguntar "como você conheceu a loja?" | Postos: **dono** recebe na porta e cuida das convidadas; **gerente** no caixa; **vendedora** + **gerente nos picos** no salão; **fotógrafa** (ou a profissional do feed, se a cobertura estiver no contrato dela) filma. | Dono |
 | 7h30 | **Café das convidadas** (comerciantes vizinhos, parceiras, influenciadoras, imprensa, líderes de grupos de mulheres) | Mesa de café no apoio da frente ou no fundo, **nunca bloqueando a rota até a porta** (exigência de segurança, Agente 1). Opcional: **bênção da loja** às 7h45, costume local; decisão do dono. | Dono |
 | 8h00 | **Portas abertas** + stories "Estamos abertos!" + post agendado | Carro de som, turno 3, das 8h às 10h no Centro. | Gerente |
-| 8h–10h | Influenciadoras fazem stories e provam peças no provador | Cada uma marca o @ da loja com o aviso de parceria (#publi), como pede o Guia de Publicidade por Influenciadores do CONAR. | Influenciadoras |
+| 8h–10h | Influenciadoras fazem stories e provam peças no provador | Cada uma marca o **@almafemininaboutique** com o aviso de parceria (#publi), como pede o Guia de Publicidade por Influenciadores do CONAR. | Influenciadoras |
 | 10h00 | **Fala de 2 minutos do dono** no salão: agradecer a Canindé, apresentar a equipe, explicar o cartão fidelidade | Gravar para o reel do agradecimento. | Dono |
 | 10h–12h | Pico de movimento esperado | Dono e gerente ajudam no salão. Fila no caixa: oferecer água e deixar o cartão fidelidade sendo preenchido. | Equipe |
 | 11h30 | Stories: "ainda dá tempo: até 14h" + contagem dos mimos restantes | Se os mimos estiverem acabando, avisar com honestidade. | Gerente |
@@ -85,14 +86,14 @@ O que **não** dizer: "tudo com desconto", "liquidação", "sorteio", "ganhe rou
 | 4 | Carro de som | 3 turnos de 2h + gravação da vinheta | 300 | ESTIMATIVA (confirmar com 2 carros de som de Canindé) | Gerente | contratar até 19/02 |
 | 5 | Arco de balões | ~4 m, cores malva, nude e dourado, montagem às 6h30 | 400 | ESTIMATIVA | Gerente | contratar até 19/02 |
 | 6 | Mimos garantidos | 150 sachês perfumados ou xuxinhas + tag | 375 | ESTIMATIVA (R$ 2,50 cada) | Dono | 28/01 (Viagem 1) |
-| 7 | Café de boas-vindas | Café, suco, água, bolo e docinhos para ~150 pessoas, copos e guardanapos | 350 | ESTIMATIVA | Gerente | encomendar até 22/02 |
+| 7 | Café de boas-vindas | Café, suco, água, bolo e docinhos para ~150 pessoas, copos e guardanapos (guardanapo com o monograma é opcional, só se sobrar verba) | 350 | ESTIMATIVA | Gerente | encomendar até 22/02 |
 | 8 | Permuta com 3 influenciadoras | 1 look por influenciadora (valor de venda até R$ 150; **custo de ~R$ 60 em peças**) em troca de stories no dia + 1 reel | 180 | ESTIMATIVA (custo da peça) | Dono | 15/02 |
-| 9 | Fotógrafa ou videomaker | 3h (7h às 10h): fotos da equipe, da fachada, das convidadas e vídeo para 3 reels | 300 | ESTIMATIVA | Dono | contratar até 19/02 |
+| 9 | Fotógrafa ou videomaker | 3h (7h às 10h): fotos da equipe, da fachada, das convidadas e vídeo para 3 reels. **Se a profissional do feed cobrir a inauguração** (`briefing-profissional-feed.md`, item 9), este item sai e os R$ 300 vão para a reserva. | 300 | ESTIMATIVA | Dono | contratar até 19/02 |
 | 10 | Decoração interna | Flores naturais em 3 vasos pequenos, plaquinha do cantinho da foto, toalha da mesa do café | 100 | ESTIMATIVA | Gerente | 26/02 |
 | 11 | Reserva | Imprevistos (pilhas, fita, impressões de última hora, chip) | 75 | — | Dono | — |
 | | **Total** | | **3.000** | | | |
 
-**Fora desta verba** (já estão com outros agentes): adesivo "Inauguração 27/02" e adesivos da porta (**Agente 2**, item F3); uniformes (**Agente 7**); horas extras, se o dono estender o horário (**Agente 7**); licença do ECAD, se houver música (**Agente 1**).
+**Fora desta verba:** a profissional do feed (R$ 5.000, paga pelo dono; `orcamento-marketing.md`). Já estão com outros agentes: adesivo "Inauguração 27/02" e adesivos da porta (**Agente 2**, item F3); uniformes (**Agente 7**); horas extras, se o dono estender o horário (**Agente 7**); licença do ECAD, se houver música (**Agente 1**).
 
 **Se o Agente 5 mantiver o teto de R$ 4.700 para tudo antes da abertura** (e não os R$ 5.500 desta instrução), estes são os cortes, em ordem: ver `orcamento-marketing.md`, seção 3.
 
@@ -106,7 +107,7 @@ O que **não** dizer: "tudo com desconto", "liquidação", "sorteio", "ganhe rou
 - [ ] Caderno ou planilha "Como você conheceu a loja?" ao lado do caixa (`medicao.md`).
 - [ ] Termos de autorização de imagem impressos (20 vias) e uma caneta (`textos-prontos.md`).
 - [ ] Celular da loja carregado + carregador portátil; posts de 27/02 agendados.
-- [ ] Confirmação por WhatsApp com: carro de som, balões, café, fotógrafa, influenciadoras.
+- [ ] Confirmação por WhatsApp com: carro de som, balões, café, fotógrafa ou profissional do feed, influenciadoras.
 
 ## 8. Metas do dia (ESTIMATIVA)
 | Indicador | Meta | Bom | Observação |

@@ -12,6 +12,6 @@
 | rodada-1 | 5 · Financeiro (1ª) | ⚠️ | 10/12/2026 | `entregas/05-financeiro/` | decisão da gerente; equilíbrio 5,8 vendas/dia |
 | rodada-2 | 6 · Marketing | ⚠️ | 10/12/2026 | `entregas/06-marketing/` | nome até 18/12; orçamento R$ 5.500 > teto R$ 4.700 |
 | rodada-2 | 7 · Operação | ⚠️ | 10/12/2026 | `entregas/07-operacao/` | gerente em 25/01; equipamentos +R$ 263; convenção coletiva |
-| fechamento | 5 · Financeiro (final) | ⬜ | | `entregas/05-financeiro/` | |
+| fechamento | 5 · Financeiro (final) | ⚠️ | 11/12/2026 | `entregas/05-financeiro/` | investimento R$ 153,4 mil (R$ 142,2 mil com cortes); aporte de R$ 150 mil; cortes a aprovar |
 | revisao | 8 · Revisor | ⬜ | | `entregas/08-revisor/` | |
 | consolidar | 0 · Orquestrador | ⬜ | | `entregas/00-orquestrador/plano-90-dias-final.md` | |

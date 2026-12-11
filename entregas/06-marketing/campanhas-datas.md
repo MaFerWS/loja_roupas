@@ -1,6 +1,7 @@
 # Agente 6 · Marketing: campanhas do Dia da Mulher, Páscoa e Dia das Mães + o primeiro mês
 
-> Versão 1, de 10/12/2026. Datas (conferidas no calendário de 2027): **Dia da Mulher, segunda, 08/03** · **Páscoa, domingo, 28/03** (Sexta-feira Santa em 26/03) · **Dia das Mães, domingo, 09/05**.
+> **Versão 2, de 11/12/2026.** Mudou: o nome da loja, **Alma Feminina Boutique** (respostas do dono, linha 16), e o estilo elegante e moderno nas peças de presente. Ofertas, datas e verbas iguais.
+> Datas (conferidas no calendário de 2027): **Dia da Mulher, segunda, 08/03** · **Páscoa, domingo, 28/03** (Sexta-feira Santa em 26/03) · **Dia das Mães, domingo, 09/05**.
 > Preços das peças: mix do contexto comum e faixas do Agente 4 (**ESTIMATIVA**; os kits mudam se a precificação final mudar). **[DEPENDE DE: Agente 4]**
 
 ## 1. Peças fixas das 3 campanhas
@@ -14,11 +15,11 @@
 | Uso | Numa compra só. Se a compra for menor, o saldo vira um novo vale com a mesma validade. Se for maior, a cliente paga a diferença. **Não é trocado por dinheiro.** |
 | Controle | Cartão numerado (001, 002…) + planilha: número, valor, data, comprador, telefone, usado em. Carimbo e rubrica da gerente. |
 | Nota fiscal | Como emitir a nota do vale-presente (na venda do vale ou quando a peça sai) é com o contador. **[DEPENDE DE: Agente 1]** |
-| Embalagem | Envelope kraft com adesivo do logo + fita malva. Grátis. |
+| Embalagem | Envelope kraft com o adesivo do monograma da Alma Feminina + fita malva. Grátis. |
 | **Vale para empresas** | Pacotes de 5 ou mais vales de R$ 50 para empresas e órgãos presentearem as funcionárias no Dia da Mulher e no Dia das Mães. Oferecer aos comerciantes e às secretarias da Prefeitura. |
 
 ### 1.2 Embalagem de presente (grátis em toda compra de presente)
-Sacola kraft + papel de seda malva + fita de cetim + adesivo do logo + **tag "Para você"** escrita à mão + **cartão de troca** (permite que quem ganhou troque a peça sem ver o preço; a loja localiza a venda pelo CPF ou pelo número do cartão).
+Sacola kraft + papel de seda malva + fita de cetim + adesivo do monograma da Alma Feminina + **tag "Para você"** escrita à mão (caneta fina ameixa) + **cartão de troca** (permite que quem ganhou troque a peça sem ver o preço; a loja localiza a venda pelo CPF ou pelo número do cartão).
 Custo por embalagem: **~R$ 3,50** (ESTIMATIVA: sacola R$ 2,00 + papel R$ 0,40 + fita R$ 0,30 + adesivo R$ 0,10 + tag e cartão R$ 0,70). Vem da verba de sacolas (`orcamento-marketing.md`).
 
 ### 1.3 Kits por faixa de preço (montados e expostos numa mesa "Presentes" perto do caixa)
@@ -46,7 +47,7 @@ O comprador de presente tem 3 medos: **errar o tamanho, errar o gosto e gastar d
 
 | Item | Decisão |
 |---|---|
-| Conceito | **"Mulheres de Canindé"**: homenagem a mulheres reais da cidade (professora, comerciante, romeira, mãe, avó), **com autorização de imagem por escrito**. A venda vem junto, sem ser o foco. |
+| Conceito | **"Mulheres de Canindé"**, assinado "Alma Feminina Boutique · moda com alma": homenagem a mulheres reais da cidade (professora, comerciante, romeira, mãe, avó), **com autorização de imagem por escrito**. A venda vem junto, sem ser o foco. |
 | Período | 01/03 a 08/03 |
 | Oferta | Kits por faixa, vale-presente, embalagem grátis. **Em 08/03: mimo para toda mulher que entrar na loja** (bombom com tag "Feliz Dia da Mulher", **120 unidades, enquanto durarem**). |
 | Empresas | Na S9, visitar 15 comerciantes e as secretarias da Prefeitura oferecendo **vale-presente para as funcionárias**. |
@@ -81,14 +82,14 @@ O comprador de presente tem 3 medos: **errar o tamanho, errar o gosto e gastar d
 > É a 2ª maior data da moda feminina. O Agente 5 prevê **maio com 8,8 vendas por dia (R$ 33,5 mil)**. A campanha fica pronta no dia 90 para que abril seja só execução.
 
 ### 4.1 Conceito
-**"Mãe é presente."** Tom carinhoso e simples, com mães reais de Canindé (com autorização). Peça-chave: a **"Lista da Mãe"**.
+**"Mãe é presente."**, assinado "Alma Feminina Boutique". Tom carinhoso, simples e elegante, com mães reais de Canindé (com autorização). Peça-chave: a **"Lista da Mãe"**.
 
 ### 4.2 Checklist do que precisa estar pronto até 03/04
 | # | Entrega | Quem | Data | Custo |
 |---|---|---|---|---|
 | 1 | Kits por faixa definidos com as peças reais do estoque e do pedido da viagem de 22/04 | Gerente + Agente 4 | 01/04 | — |
 | 2 | Lista de peças para a viagem de 22/04 (mais presentes: blusas de R$ 49,90, vestidos, acessórios, plus size) | Gerente + Agente 4 | 03/04 | (verba de compras) |
-| 3 | Artes no Canva: post de lançamento, 3 posts de kits, convite da Lista da Mãe, cartaz A3 da vitrine, adesivo pequeno da vitrine, story de contagem | Gerente | 02/04 | R$ 0 |
+| 3 | Artes no Canva, com os templates deixados pela profissional do feed (`briefing-profissional-feed.md`): post de lançamento, 3 posts de kits, convite da Lista da Mãe, cartaz A3 da vitrine, adesivo pequeno da vitrine, story de contagem | Gerente | 02/04 | R$ 0 |
 | 4 | Cartões "Lista da Mãe" impressos (200 un) + refil de vale-presente (100 un) | Gerente | pedir em 01/04 | R$ 100 (abril) |
 | 5 | Embalagens extras de presente: 100 sacolas kraft, papel de seda, fita | Gerente | pedir em 01/04 | R$ 200 (abril) |
 | 6 | 10 legendas e 3 roteiros de reel escritos (base: `textos-prontos.md` e `roteiro-conteudo.md`) | Gerente | 03/04 | R$ 0 |
