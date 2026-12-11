@@ -23,6 +23,9 @@
 | 15 | Marketing | **O plano é do Agente 6. O dono vai pagar uma profissional para organizar o feed: R$ 5.000.** Premissa prudente: os R$ 5.000 somam-se às verbas do plano do Agente 6, até o dono dizer o contrário. | 10/12/2026 |
 | 16 | Nome da loja | **Alma Feminina Boutique — estilo elegante e moderno.** | 10/12/2026 |
 | 17 | Gerente começa quando? | **01/02/2027.** O dono faz sozinho a 1ª viagem de compras a Fortaleza (28/01). | 10/12/2026 |
+| 18 | Presença no salão (~26 h fixas por semana na escala do Agente 7) | **Sim, o dono estará lá.** Mantém a escala. | 11/12/2026 |
+| 19 | Viagem 1 a Fortaleza (35% do estoque) | **Manter em 28/01, o dono vai sozinho.** (O Revisor sugeriu 04/02 com a gerente; o dono preferiu manter.) | 11/12/2026 |
+| 20 | Cortes do Agente 5 para caber em R$ 150 mil | **Aprovados**: vitrine no plano B, sem abrir o vão de vidro na fachada; notebook próprio; demais cortes da lista. Investimento de ~R$ 142,2 mil. Aporte de R$ 150 mil (R$ 120 mil em 04/01 + R$ 30 mil até 01/02). | 11/12/2026 |
 
 ## Outras informações do dono
 
