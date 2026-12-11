@@ -4,6 +4,8 @@ Plano de 90 dias (**04/01/2027 a 03/04/2027**) para montar e fazer funcionar uma
 
 O plano é feito por **8 agentes de IA**: um orquestrador, seis especialistas e um revisor independente. Eles rodam no **Claude Code** e trabalham só com os arquivos deste repositório: leem o contexto, gravam suas entregas e passam informação uns aos outros por meio de resumos.
 
+> **Comece por aqui:** o plano de negócio passo a passo está em [`entregas/00-orquestrador/plano-90-dias-final.md`](entregas/00-orquestrador/plano-90-dias-final.md) e o fluxo dos agentes em [`FLUXO.md`](FLUXO.md).
+
 ## Os agentes
 
 | Nº | Agente | Arquivo | Rodada |
