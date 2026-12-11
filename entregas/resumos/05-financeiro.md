@@ -1,23 +1,58 @@
-## RESUMO PARA O ORQUESTRADOR — Agente 5 · Financeiro · 1ª rodada (10/12/2026)
+## RESUMO PARA O ORQUESTRADOR — Agente 5 · Financeiro · FECHAMENTO (11/12/2026)
 
-1. INVESTIMENTO TOTAL R$ 121.115: R$ 1.115 acima do mínimo do dono (R$ 120 mil) e R$ 28.885 abaixo do teto (R$ 150 mil). Composição: estoque R$ 27.788 (peças R$ 25 mil + frete + ICMS de entrada) · estrutura R$ 19.771 · equipamentos R$ 17.178 · adequação R$ 12.500 · legalização R$ 2.500 · pré-operacional R$ 6.900 · folha e contas de jan–fev R$ 6.007 · reserva R$ 5.885 · capital de giro R$ 22.587 (3 meses de custo fixo). Referência de nov/2026: R$ 117.178.
-2. TETOS POR AGENTE: Agente 2 R$ 42.071 (estrutura + adequação + ar-condicionado + som) · Agente 4 R$ 26.800 (peças + frete + viagens) · Agente 1 R$ 2.500 (e confirmar o ICMS de entrada, R$ 1.788 reservados) · Agente 6 R$ 4.700 antes de abrir + R$ 700/mês · Agente 7 R$ 8.778 (PDV, maquininha, câmeras, uniformes, exames); folha: gerente R$ 2.500 e vendedora R$ 1.800 (ESTIMATIVA).
-3. DESEMBOLSO: aporte de R$ 120 mil na semana 1 (04/01). O pico de gastos é de 01 a 21/02 (semanas 5 a 7: R$ 63 mil, com compra de estoque nas semanas 5 e 7 e saldo do mobiliário na semana 6). O CNPJ e a conta PJ precisam estar abertos antes de 01/02 [DEPENDE DE: Agente 1].
-4. SALDO MÍNIMO NOS 90 DIAS: R$ 28.169 (pessimista), R$ 28.771 (realista), R$ 29.568 (otimista), todos na semana 12 (22–28/03). Até 06/06: R$ 14,8 mil, R$ 19,3 mil e R$ 24,9 mil. O caixa não fica negativo em nenhum cenário até 06/06. No pessimista, se nada for feito, ele fica abaixo do colchão de R$ 10 mil por volta de jul–ago/2027 (estimativa).
-5. PONTO DE EQUILÍBRIO REFEITO: R$ 22.464/mês (antes R$ 12.373) = R$ 887/dia = R$ 5.320/semana = 5,8 vendas/dia = 10,4 peças/dia. Os motivos são a gerente CLT, o desconto de 8% e o frete + ICMS de entrada. A margem de contribuição é de 37,5%.
-6. METAS DIÁRIAS DO CENÁRIO REALISTA: março 4,9 vendas e 8,8 peças/dia (R$ 750/dia, R$ 19,5 mil no mês, abaixo do equilíbrio por causa da rampa); abril 6,0 vendas/dia (R$ 22,8 mil); maio 8,8 vendas/dia (R$ 33,5 mil, Dia das Mães); mês normal 7 vendas e 12,6 peças/dia (R$ 1.071/dia). Ticket médio de R$ 153 depois do desconto.
-7. DRE EM 12 MESES (mar/27–fev/28): pessimista −R$ 28,1 mil · realista +R$ 22,2 mil (6,8%; antes R$ 57,5 mil) · otimista +R$ 85,9 mil. Payback no realista: cerca de 5 anos.
-8. A DECISÃO QUE MAIS PESA É A EQUIPE: sem gerente, o equilíbrio cai para 3,6 vendas/dia; com uma 2ª vendedora no lugar da gerente, para 5,2. Recomendo contratar as duas com contrato de experiência [DEPENDE DE: Agente 7 e contador].
-9. REGRAS: separar 51% de cada venda numa conta PJ só de estoque (e não 42%, por causa do desconto, do frete e do ICMS); não antecipar recebíveis por rotina (antecipar tudo custa R$ 7,2 mil/ano); nenhuma retirada antes de 3 meses abertos, e depois no máximo 50% do lucro do mês anterior.
-10. CONTINGÊNCIA EM 31/03: se março faturar menos de R$ 13 mil → mexer na equipe ao fim da experiência (cerca de 01/05), repor 70% só da curva A, liquidar peças paradas, pedir boleto 30/60 dias, cortar o marketing para R$ 300. Aporte novo de no máximo R$ 15 mil e só com as vendas crescendo. Linha de parada em 30/06.
-11. PENDÊNCIAS: ICMS de entrada de 13% sobre as compras de fora do CE é premissa prudente [DEPENDE DE: Agente 1]; custo e preço médio, frete e prazo dos fornecedores [DEPENDE DE: Agente 4]; valores reais do mobiliário e as datas de pagamento [DEPENDE DE: Agente 2]; inauguração [DEPENDE DE: Agente 6]; salários, maquininha e sistema [DEPENDE DE: Agente 7].
-12. Arquivos: entregas/05-financeiro/plano-financeiro-rodada-1.xlsx (14 abas, com fórmulas, recalculado no LibreOffice, sem erros) · plano-financeiro-rodada-1.md · gera_plano_financeiro.py (refaz a planilha para o fechamento).
+1. **O que mudou desde a 1ª rodada:**
+   - entraram os valores reais dos Agentes 1, 2, 4, 6 e 7 e as decisões do dono: marcenaria de R$ 20 mil, feed de R$ 5 mil e gerente em 01/02;
+   - o investimento subiu de R$ 121.115 para **R$ 153.410 sem cortes**, o que passa R$ 3.410 do teto;
+   - o aporte necessário subiu de R$ 120 mil para **R$ 150 mil**;
+   - o equilíbrio caiu de 5,8 para **5,3 vendas/dia**, e o lucro do realista em 12 meses subiu de R$ 22,2 mil para **R$ 34,1 mil**.
+2. **INVESTIMENTO FINAL RECOMENDADO: R$ 142.239** (com cortes; R$ 7.761 abaixo do teto). Gasto de verdade: R$ 111.146; reserva + capital de giro: R$ 31.093.
+   - Por grupo: estoque 27.841 (com ICMS de R$ 2.180) · estrutura 27.531 · equipamentos 16.368 · adequação 17.264 · legalização 4.500 · pré-operacional 11.450 · folha e contas jan–fev 6.192 · reserva 7.711 · giro 23.382.
+   - **Cortes (−R$ 11.171), que dependem do ok do dono:** vitrine no plano B (−4.450), notebook do dono (−2.600), cortes do marketing do Agente 6 (−800), nobreak e cofre em abril (−750), trilho em promoção, copa, busto plus e decoração.
+3. **R$ 20 mil da marcenaria [PREMISSA]:**
+   - DENTRO: canaletado, cremalheiras e barras, araras e giratória, mesas-ilha, nichos, balcão, tablado da vitrine, estantes do estoque e montagem (R$ 18.213 na lista do Agente 2).
+   - FORA: manequins 3.765, kit dos provadores 2.496, espelho focal 550, puffs 420, decoração 300, cabides 877.
+   - Também fora, por não serem mobiliário: iluminação 3.624, eletricista 1.000, drywall 4.290, porta 550, pintura 900, fachada 4.100, WC acessível 2.000 [PREMISSA], vitrine (plano B) 800.
+4. **APORTE:** R$ 120 mil em 04/01 + **R$ 30 mil até 01/02**.
+   - Só com R$ 120 mil e com os cortes, o caixa fica negativo a partir de **05–11/04** no pessimista (−R$ 1.477) e chega a **−R$ 16.171 em 31/05–06/06** (realista: −R$ 10.563).
+   - Sem os cortes, fica negativo já em **01–07/03** (pessimista −R$ 1.140; até 06/06, −R$ 26.326).
+5. **SALDO MÍNIMO DE CAIXA** (recomendado = R$ 150 mil + cortes):
+   - nos 90 dias: R$ 33.622 (pessimista) · R$ 34.198 (realista) · R$ 34.966 (otimista), **todos na semana 11 (15–21/03)**;
+   - até 06/06: R$ 13.829 (pessimista, 31/05–06/06) · R$ 19.437 (realista, 10–16/05) · R$ 24.488 (otimista);
+   - **não fica negativo em nenhum cenário.**
+6. **METAS DIÁRIAS:**
+   - **Equilíbrio:** R$ 854/dia = R$ 5.125/semana = R$ 21.498/mês = **5,3 vendas e 9,6 peças/dia** (ticket de R$ 160,71).
+   - **Realista:**
+
+     | Mês | Vendas/dia | Peças/dia | R$/dia | R$ no mês |
+     |---|---:|---:|---:|---:|
+     | Março | 4,9 | 8,8 | 788 | 18.900 |
+     | Abril | 6,0 | 10,7 | 956 | 23.906 |
+     | Maio | 8,8 | 15,8 | 1.406 | 35.156 |
+     | Mês normal | 7,0 | 12,6 | 1.125 | 29.250 |
+
+   - **[DEPENDE DE: Agente 7]** atualizar as metas da equipe: março caiu por causa dos feriados de 19 e 25/03.
+7. **DRE em 12 meses (mar/27–fev/28):** pessimista −R$ 25.514 · realista +R$ 34.074 (9,9%; acumulado positivo em jun/27) · otimista +R$ 106.861. Margem de contribuição de 40,5%; custo fixo de R$ 8.697/mês.
+8. **Premissas usadas:**
+   - Simples a 5,7% (mínimo, Agente 1);
+   - maquininha a 2,64% no mix (Agente 7); a InfinitePay é a mais barata no realista (R$ 659/mês);
+   - **ICMS Antecipado a 16,25% [PREMISSA, teto do Agente 1]**, que deixa o markup em **2,28×**, abaixo do alvo de 2,3× **[DEPENDE DE: Agente 4, rever preço das marcas do Sul; contador, confirmar o %]**.
+9. **Regras:**
+   - separar **48%** de cada venda para a conta de estoque;
+   - não antecipar por rotina (antecipar tudo custa R$ 7,5 mil/ano no realista);
+   - nenhuma retirada até 31/05, depois no máximo 50% do lucro do mês anterior;
+   - reposição quinzenal = 100% do custo vendido (Agente 4 usa 80%).
+10. **Contingência em 31/03** (março < R$ 13 mil):
+    - cortar a viagem do Dia das Mães para R$ 2 mil e adiar a 2ª entrega do O/I (no pessimista o estoque iria a R$ 37 mil);
+    - repor 70% só da curva A; pedir boleto 30/60;
+    - decidir a equipe até 01/05 (fim da experiência da gerente; da vendedora, 31/03);
+    - **sem dinheiro novo além dos R$ 150 mil**; linha de parada em 30/06.
+11. **Arquivos:** `entregas/05-financeiro/plano-financeiro-final.xlsx` (15 abas, fórmulas, recalculado no LibreOffice, 0 erros) · `plano-financeiro-final.md` · `gera_plano_financeiro.py` (versão final) · `gera_plano_financeiro_rodada1.py` (histórico).
 
 ### PERGUNTAS PARA O DONO
-1. A gerente CLT precisa estar desde o início, já que o senhor estará na loja o tempo todo? Qual salário? (Premissa: R$ 2.500, contratada em 01/02.)
-2. O saldo final da obra civil sai destes R$ 120–150 mil? Quanto e quando? (Premissa: não sai.)
-3. Confirma depositar R$ 120 mil na conta PJ e deixar os outros R$ 30 mil fora da empresa, como reserva para contingência?
-4. Quais são os feriados municipais de Canindé, e a loja abre em feriados ou domingos de festa?
-5. O senhor já tem relacionamento com algum banco ou maquininha (BNB, BB, Caixa, cooperativa)?
-6. Já existe ar-condicionado no imóvel? (Premissa: não; R$ 9 mil no orçamento.)
-7. Pró-labore: o contador exige um pró-labore mínimo? (Premissa: R$ 0.)
+1. Aprova os cortes (sobretudo a **vitrine no plano B** e o **notebook próprio**)? Sem eles o investimento passa do teto em R$ 3,4 mil e o caixa encosta em R$ 3,7 mil em junho no pessimista.
+2. Confirma colocar os **R$ 150 mil** na empresa: R$ 120 mil em 04/01 e R$ 30 mil até 01/02?
+3. O que exatamente a marcenaria entrega nos R$ 20 mil? Inclui estantes de aço, araras de metal, manequins, espelhos ou puffs? Qual a forma de pagamento? (Premissa: 50% no fechamento e 50% na entrega.)
+4. Os R$ 5.000 da profissional do feed são um pacote único ou mensal? (Premissa: pacote único, 50% em janeiro e 50% na inauguração, somado ao plano do Agente 6.)
+5. Já existem ar-condicionados no imóvel? (Premissa: não; R$ 9.000.)
+6. O contador confirma o **% do ICMS Antecipado** (13% ou 16,25%) e se a loja pode se credenciar para pagar no dia 20?
+7. Em qual banco vai abrir a conta PJ, para pedir a proposta de maquininha e de capital de giro?
